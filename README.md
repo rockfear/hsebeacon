@@ -54,3 +54,11 @@
 ## 期數寫法
 
 期數一律寫成兩位數：中文「第 04 期」、英文「Issue 04」，連結文字、首頁卡片、內文提及舊期數都一樣。
+
+## 系統性行為安全專頁
+
+- `behavior.html`／`en/behavior.html` 是第三支柱「系統性行為安全 Systemic Behavioral Safety（SBS）」的研究專頁，全站導覽第三項連到這裡，首頁 `#research` 只放摘要與入口。
+- SBS 是本站倡議中的整合性框架：頁面與文章都要保留「研究中框架、尚未完成實證驗證」的定位，不宣稱已獲國際認證或比既有理論更先進。
+- 核心專文「當 BBS 只觀察員工，誰來觀察系統？」尚未發布：專頁閱讀路線只標「籌備中」，不放連結，也不要建立 article 頁面，等作者通知。
+- 新增屬於行為安全的專文時，更新專頁的「閱讀路線」，若對應實踐閉環的某一階段，也在該步驟下加「延伸」連結；規劃中的八個專題發布後改成連結。
+- 英文版沿用站內英式拼寫，但專有名詞與標語保留原文：Systemic Behavioral Safety、Behavior-Based Safety、Interlocking Behavioral Contingencies、"Beyond changing behavior, redesign the systems that shape it."

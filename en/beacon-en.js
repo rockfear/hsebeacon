@@ -1,7 +1,7 @@
 /* English labels and buoy data for the 3D sea on en/index.html.
    Keep in step with NODES in ../beacon3d.js: same order, sections and links. */
 window.BEACON_I18N = {
-  ch: { t: 'HSE Trends', p: 'Risk in Practice', r: 'Behavioural Science' },
+  ch: { t: 'HSE Trends', p: 'Risk in Practice', r: 'Behavioral Safety' },
   kind: { official: 'Official source', analysis: "Author's analysis", open: 'Open question' },
   hud: 'Light Fl W 12s  Bearing ',
   list: function (n) { return 'All buoys (' + n + ')'; },
@@ -27,8 +27,8 @@ window.BEACON_I18N = {
     { ch: 'p', short: 'Deadlines', kind: 'official', title: 'GSV ties incident reports to response deadlines', fig: '85%+', figLabel: 'accident reduction recorded in the case', meta: 'Denmark · Issue 02', text: 'Mobile reports automatically notify the safety department and must be handled within 36 hours. Individual contributions are not broken out.', href: 'issue-02.html#case-3', cta: 'See the case' },
 
     { ch: 'r', short: 'Silence', kind: 'analysis', title: "Everyone says it's fine. How does a manager know it really is?", meta: 'Essay · 2026.11.28', text: 'Meeting-room silence through the ABC model: confidential interviews, staffing changes and follow-up at Singer Instruments, making speaking up worthwhile, and letting BBS observe managers too.', href: 'article-04.html', cta: 'Read the article' },
-    { ch: 'r', short: 'Stop work', kind: 'open', title: 'Time pressure and the decision to stop work', meta: 'Research agenda', text: "When the schedule is tight or handover information is thin, what shapes a worker's decision to pause the job?", href: '#research', cta: 'See the research agenda' },
-    { ch: 'r', short: 'Speaking up', kind: 'open', title: 'Supervisor response and hazard reporting', meta: 'Research agenda', text: "How does a supervisor's first response, and whether they report back on progress, affect an employee's willingness to report next time?", href: '#research', cta: 'See the research agenda' },
-    { ch: 'r', short: 'Design', kind: 'open', title: 'Work design and control measures', meta: 'Research agenda', text: 'How do forms, tools and equipment affect whether safety steps get done? Which steps are most often stuck or skipped?', href: '#research', cta: 'See the research agenda' }
+    { ch: 'r', short: 'Stop work', kind: 'open', title: 'Time pressure and the decision to stop work', meta: 'Research agenda', text: "When the schedule is tight or handover information is thin, what shapes a worker's decision to pause the job?", href: 'behavior.html#questions', cta: 'See the research questions' },
+    { ch: 'r', short: 'Speaking up', kind: 'open', title: 'Supervisor response and hazard reporting', meta: 'Research agenda', text: "How does a supervisor's first response, and whether they report back on progress, affect an employee's willingness to report next time?", href: 'behavior.html#questions', cta: 'See the research questions' },
+    { ch: 'r', short: 'Design', kind: 'open', title: 'Work design and control measures', meta: 'Research agenda', text: 'How do forms, tools and equipment affect whether safety steps get done? Which steps are most often stuck or skipped?', href: 'behavior.html#questions', cta: 'See the research questions' }
   ]
 };
