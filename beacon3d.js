@@ -16,24 +16,24 @@
   var KIND = { official: '官方來源', analysis: '作者分析', open: '待驗證問題' };
 
   var NODES = [
-    { ch: 't', short: '台灣', kind: 'official', title: '台灣：增列結晶型游離二氧化矽濃度監測', meta: '第 04 期 · 11/20 公告', text: '職安署公告指定業別及特定粉塵場所增列監測，與監測對象、採樣數量及頻率實施方式，2027/1/1 生效。企業暴露改善成效仍待監測。', href: 'issue-04.html#regions', cta: '看第 04 期區域動向' },
-    { ch: 't', short: '美國', kind: 'official', title: '美國：CSB 公布遠端隔離安全影片', meta: '第 04 期 · 11/12 公布', text: '以 2019 年 ITC、PES、TPC 三案說明手動或現地閥在火災時難以安全接近。超出七天窗口，列為製程安全背景。', href: 'issue-04.html#regions', cta: '看第 04 期區域動向' },
-    { ch: 't', short: '英國', kind: 'official', title: '英國：HSE 發布 2025/26 年度職業健康與安全統計', fig: '89.1 萬', figLabel: '名工作者有工作相關壓力、憂鬱或焦慮', meta: '第 04 期 · 11/19 發布', text: '造成 1,820 萬工作日損失。整體職業健康風險及相關工日損失比率近四年大致持平。', href: 'issue-04.html#regions', cta: '看第 04 期區域動向' },
-    { ch: 't', short: '日本', kind: 'official', title: '日本：東京勞動局更新建設業安全衛生對策', meta: '第 04 期 · 11/20 更新', text: '因死亡災害增加而提出防災要求。此為主管機關行動公告，尚無介入後事故下降的證據。', href: 'issue-04.html#regions', cta: '看第 04 期區域動向' },
-    { ch: 't', short: '挪威', kind: 'official', title: '挪威：Havtil 稽核 ConocoPhillips 承重結構運行監測', meta: '第 04 期 · 11/20 公布 · 回覆期限 12/11', text: '確認一項缺失，涉及可能遭來訪船舶撞擊的橋樑之設計載荷及抗撞能力。修復及驗證仍待後續資料。', href: 'issue-04.html#regions', cta: '看第 04 期區域動向' },
+    { ch: 't', short: '台灣', kind: 'official', title: '台灣：職安署科技防災研討會與高科技廠房專案檢查', meta: '第 05 期 · 11/24 研討會 · 11/25 說明', text: '研討會涵蓋製程安全、智慧監測、AI 應用及大廠帶小廠；職安署另說明已啟動高科技廠房專案檢查與跨部會聯防。個別企業改善仍須另查現場成果。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
+    { ch: 't', short: '美國', kind: 'official', title: '美國：Iowa 受控爆破後 EPA 公布初步水樣結果', meta: '第 05 期 · 11/25 爆破 · 11/28 公布', text: '劣化疊氮化鉛受控爆破後，EPA 公布初步水樣結果及採樣方法。部分其他介質結果仍待驗證。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
+    { ch: 't', short: '英國', kind: 'official', title: '英國：Bed Down 機械防護裁罰與 OSCAR 職業壓力研究', meta: '第 05 期 · 11/23–24 公布', text: '事故發生於 2024/5/1、判決日期為 2026/11/20，事故後已裝設開門連鎖。OSCAR 研究指出工作需求、控制權、支持、角色及組織變動等危害需要風險評估與員工參與。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
+    { ch: 't', short: '日本', kind: 'official', title: '日本：冬季防災訊息與旋轉軸捲入移送案', meta: '第 05 期 · 11/25–27 公告', text: '鹿兒島勞動局公告因涉嫌未防止旋轉軸捲入而移送案件，不能將移送視為定罪或改善完成。北海道及岡山勞動局公布冬季防災相關訊息。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
+    { ch: 't', short: '挪威', kind: 'official', title: '挪威：Havtil 稽核 Goliat FPSO 工作環境', fig: '7 項', figLabel: '缺失', meta: '第 05 期 · 11/26 公布', text: '涵蓋化學健康危害、心理社會環境、控制室工作安排、員工參與及工時管理。回覆期限日期應向原報告確認，尚無缺失已結案的證據。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
 
     { ch: 'p', short: '控制層級', kind: 'analysis', title: '提醒了一百次，為什麼事故還是發生？', meta: '專文 · 2026.11.03', text: '從「叫人小心」到「讓系統不容易出錯」。用米德爾頓酒廠卸桶案例，談控制層級、工程控制與一線參與設計。', href: 'article-01.html', cta: '閱讀全文' },
     { ch: 'p', short: '有效性驗證', kind: 'analysis', title: '風機基礎撐過第一個冬天，為什麼還要回去量？', meta: '專文 · 2026.11.18', text: '用 Rampion 礁體方塊試點拆解三條驗證軌道，再談 CAPA 從執行完成、功能有效到持續有效。', href: 'article-02.html', cta: '閱讀全文' },
     { ch: 'p', short: '結案判斷', kind: 'analysis', title: '濃度降了，真的可以結案了嗎？', meta: '專文 · 2026.11.24', text: '用甲醇排氣改善、York 土壤整治與英格蘭 PFAS 監測，把「完成」和「有效」分開，先定義範圍、驗證效果、安排追蹤。', href: 'article-03.html', cta: '閱讀全文' },
+    { ch: 'p', short: '開門連鎖', kind: 'official', title: 'Bed Down：卡料清除時，人員可接近仍在轉動的刀頭', fig: '2 萬英鎊', figLabel: '罰款，另付 8 千英鎊費用', meta: '英國 · 第 05 期', text: '檢修門原未設連鎖，開門時危險部件仍運轉；事故後裝設連鎖開關。來源未提供停止時間量測或完整安全控制驗證數據。', href: 'issue-05.html#case-1', cta: '看案例' },
+    { ch: 'p', short: '基準採樣', kind: 'official', title: 'Iowa：受控爆破前後，先建立基準再檢視環境數據', fig: '38 個', figLabel: '初步公布的事後公共供水樣本，未檢出鉛', meta: '美國 · 第 05 期', text: '事前、事後採樣空氣、水、土壤與灰塵。部分住家仍未能進入採樣，其他結果仍在接收及驗證。', href: 'issue-05.html#case-2', cta: '看案例' },
+    { ch: 'p', short: '獨作警報', kind: 'official', title: 'Amarsul：把獨作警報連接到救援及輸送帶保護', fig: '415 名', figLabel: '員工，從事都市廢棄物處理與資源回收', meta: '葡萄牙 · 第 05 期', text: '穿戴裝置偵測不動時通知安全哨與管理者，輸送帶偵測跌落後緊急鎖定並防止再啟動。成效屬官方收錄的定性結果。', href: 'issue-05.html#case-3', cta: '看案例' },
     { ch: 'p', short: '外部諮詢', kind: 'official', title: 'RMP 金屬加工，用外部諮詢維持管理制度', fig: '2025', figLabel: '再獲 SHARP 認可', meta: '美國 · 第 04 期', text: '自 2013 年與 TOSHA 現場諮詢合作，2024 年無可記錄職業傷病案例。公開資料未提供各措施成效。', href: 'issue-04.html#case-1', cta: '看案例' },
     { ch: 'p', short: '保密訪談', kind: 'official', title: 'Singer Instruments，把壓力訊號轉成職務與人力調整', fig: '2 人', figLabel: '因工作壓力請病假的員工，均成功復工', meta: '英國 · 第 04 期', text: '以保密訪談釐清工作量疑慮，再增加人力及推行跨職務訓練，數週後回訪。來源沒有量化病假降幅。', href: 'issue-04.html#case-2', cta: '看案例' },
     { ch: 'p', short: '自動化搬運', kind: 'official', title: 'Dinamica Generale，以自動化減少重複搬運', fig: '約 6 萬件', figLabel: '每年移除的人工搬運，單件 5–30 公斤', meta: '義大利 · 第 04 期', text: '協作機器人、自動清洗系統與電子控制搬運輔具，總投資約 34.4 萬歐元。無完整前後事故率資料。', href: 'issue-04.html#case-3', cta: '看案例' },
     { ch: 'p', short: '局部排氣', kind: 'official', title: '甲醇沾塗作業，將排氣設計移到逸散源附近', fig: '<0.888', figLabel: 'ppm，改造後甲醇濃度（原 15.95 ppm）', meta: '台灣 · 第 03 期', text: '後吸槽式氣罩搭配局部圍封。摘要未交代完整採樣條件。', href: 'issue-03.html#case-1', cta: '看案例' },
     { ch: 'p', short: '整治達標', kind: 'official', title: 'York 舊乾洗污染場址，用採樣確認整治達標', fig: '約 2 年', figLabel: 'EPA 估計達到源區目標的時間', meta: '美國 · 第 03 期', text: '所有採樣位置與深度均達到 PCE 土壤目標，後續轉向地下水污染羽流。', href: 'issue-03.html#case-2', cta: '看案例' },
     { ch: 'p', short: '趨勢監測', kind: 'official', title: 'PFAS 管理，用多年監測驗證環境變化', fig: '−30%', figLabel: '河川 PFOS，2016–2025 年', meta: '英格蘭 · 第 03 期', text: '個別措施的貢獻比例無法由趨勢數字判定，PFAS 仍廣泛存在。', href: 'issue-03.html#case-3', cta: '看案例' },
-    { ch: 'p', short: '申報合規', kind: 'official', title: '高露潔棕欖補報進口化學品資料', fig: '47 項', figLabel: '超過申報門檻的化學品', meta: '美國 · 第 02 期', text: '補齊資料是已確認成果，公開資料未提供排放或暴露變化。', href: 'issue-02.html#case-1', cta: '看案例' },
-    { ch: 'p', short: '防沖刷', kind: 'official', title: 'Rampion 分開驗證防沖刷與生態效益', fig: '7.5 萬', figLabel: '布放的礁體方塊約數', meta: '英國 · 第 02 期', text: '布放結構經第一個冬季仍穩定，生物多樣性效益仍待監測。', href: 'issue-02.html#case-2', cta: '看案例' },
-    { ch: 'p', short: '通報時限', kind: 'official', title: 'GSV 把事故通報接到處理時限', fig: '逾 85%', figLabel: '案例記載的事故降幅', meta: '丹麥 · 第 02 期', text: '手機通報自動通知安全部門，並要求 36 小時內處理。各項措施的個別貢獻未拆分。', href: 'issue-02.html#case-3', cta: '看案例' },
 
     { ch: 'r', short: '組織沉默', kind: 'analysis', title: '大家都說沒問題，主管怎麼知道真的沒問題？', meta: '專文 · 2026.11.28', text: '用 ABC 模型看會議室裡的沉默，從 Singer Instruments 的保密訪談、人力調整與回訪，談讓說出問題真的有用，並讓 BBS 也觀察主管。', href: 'article-04.html', cta: '閱讀全文' },
     { ch: 'r', short: '停工', kind: 'open', title: '時間壓力與停工判斷', meta: '研究議程', text: '工期緊迫或交接資訊不足時，哪些條件會影響工作者暫停作業的決定？', href: 'behavior.html#questions', cta: '看研究問題' },
