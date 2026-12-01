@@ -373,3 +373,9 @@ a.pillar:hover{border-color:var(--accent)}
 @media (max-width:640px){.m2 svg{min-width:600px}.model.m2 figcaption{text-align:start}}
 :lang(en) .m1 .t:not(.c){font-size:13px}
 .m1 .t.c{fill:var(--accent-ink)}
+/* 核心觀點專文 */
+.definition{margin:1.5rem 0;padding:1.1rem 1.3rem;background:var(--band);color:var(--band-ink);border-left:4px solid var(--accent)}
+.definition p{margin:0;font-weight:700;line-height:1.85}
+.core-q{padding:.7rem .9rem;background:var(--tint);font-weight:700}
+.core-q span{display:block;font-size:.78rem;color:var(--muted);font-weight:700;margin-bottom:.15rem}
+.core-cta{margin:0 0 1.25rem}

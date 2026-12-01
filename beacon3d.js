@@ -35,6 +35,7 @@
     { ch: 'p', short: '整治達標', kind: 'official', title: 'York 舊乾洗污染場址，用採樣確認整治達標', fig: '約 2 年', figLabel: 'EPA 估計達到源區目標的時間', meta: '美國 · 第 03 期', text: '所有採樣位置與深度均達到 PCE 土壤目標，後續轉向地下水污染羽流。', href: 'issue-03.html#case-2', cta: '看案例' },
     { ch: 'p', short: '趨勢監測', kind: 'official', title: 'PFAS 管理，用多年監測驗證環境變化', fig: '−30%', figLabel: '河川 PFOS，2016–2025 年', meta: '英格蘭 · 第 03 期', text: '個別措施的貢獻比例無法由趨勢數字判定，PFAS 仍廣泛存在。', href: 'issue-03.html#case-3', cta: '看案例' },
 
+    { ch: 'r', short: '觀察系統', kind: 'analysis', title: '當 BBS 只觀察員工，誰來觀察系統？', meta: '核心觀點 01 · 2026.12.02', text: '從 BBS 的四個盲點出發，提出系統性行為安全管理（SBS）的定義、五個觀察層次、五步實踐流程與候選績效指標。', href: 'sbs-01.html', cta: '閱讀全文' },
     { ch: 'r', short: '組織沉默', kind: 'analysis', title: '大家都說沒問題，主管怎麼知道真的沒問題？', meta: '專文 · 2026.11.28', text: '用 ABC 模型看會議室裡的沉默，從 Singer Instruments 的保密訪談、人力調整與回訪，談讓說出問題真的有用，並讓 BBS 也觀察主管。', href: 'article-04.html', cta: '閱讀全文' },
     { ch: 'r', short: '停工', kind: 'open', title: '時間壓力與停工判斷', meta: '研究議程', text: '工期緊迫或交接資訊不足時，哪些條件會影響工作者暫停作業的決定？', href: 'behavior.html#questions', cta: '看研究問題' },
     { ch: 'r', short: '通報', kind: 'open', title: '主管回應與危害通報', meta: '研究議程', text: '主管首次回應的方式，以及後續是否回報處理進度，如何影響員工下次通報的意願？', href: 'behavior.html#questions', cta: '看研究問題' },
