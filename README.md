@@ -1,6 +1,6 @@
 # 環安衛航標 HSE Beacon
 
-靜態網站，以 GitHub Pages 公開於 https://rockfear.github.io/hsebeacon/ 。頁面中的 canonical、og:url、og:image、JSON-LD、`sitemap.xml` 與 `robots.txt` 都寫成這個網址。
+靜態網站，以 GitHub Pages 公開於自訂網域 https://hsebeacon.com/（`CNAME` 檔內容為 `hsebeacon.com`，請勿刪除；hsebeacon.tw 在 GoDaddy 以 301 轉址到 hsebeacon.com，舊網址 rockfear.github.io/hsebeacon/ 由 GitHub 自動轉址）。頁面中的 canonical、og:url、og:image、JSON-LD、`sitemap.xml` 與 `robots.txt` 都寫成這個網址。
 
 預定正式網域為 `hsebeacon.tw`，尚未設定。接上網域時：加回 `CNAME`（內容為 `hsebeacon.tw`），把上述網址全部改成 `https://hsebeacon.tw/`，並更新 Portaly 贊助頁感謝文字裡的連結。
 
@@ -46,7 +46,7 @@
 `en/` 資料夾放全站英文版，檔名與中文版一一對應（`en/index.html`、`en/issue-NN.html`、`en/article-NN.html`），共用上層的 `style.css`、`vendor/`、`assets/`、`share.js`、`beacon3d.js`（路徑寫成 `../`）。
 
 - 每頁 `<head>` 都有三條 `<link rel="alternate" hreflang>`（zh-Hant-TW、en、x-default），頁首導覽最後一個連結是語言切換：中文頁 `EN` 指向 `en/同檔名`，英文頁 `中文` 指向 `../同檔名`。
-- 英文頁 `<html lang="en">`，canonical 與 og:url 指向 `https://rockfear.github.io/hsebeacon/en/…`。品牌顯示為「HSE Beacon」，旁邊以 `lang="zh-Hant-TW"` 保留「環安衛航標」。
+- 英文頁 `<html lang="en">`，canonical 與 og:url 指向 `https://hsebeacon.com/en/…`。品牌顯示為「HSE Beacon」，旁邊以 `lang="zh-Hant-TW"` 保留「環安衛航標」。
 - 3D 海域英文文字在 `en/beacon-en.js`（`window.BEACON_I18N`）：欄目名稱、來源標籤與浮標資料，順序、欄目與連結要和 `beacon3d.js` 的 `NODES` 一致；趨勢浮標標英文國名，實戰浮標標英文關鍵字（一兩個字）。
 - 翻譯原則：週報忠於原文、用平實英文；作者專文採意譯並保留語氣，頁首註明譯自中文原文並連回中文版。
 - 新增一期時：同時建立 `en/issue-NN.html`、更新 `en/index.html`（最新週報、期數清單、海域面板預設內容）、`en/beacon-en.js`、上一期英文頁的導覽與頁尾，以及 `sitemap.xml` 的英文網址。
@@ -65,6 +65,6 @@
 
 ## 對外連結
 
-- 所有指向站外的連結（官方來源、Portaly 贊助、分享按鈕、文獻連結等）一律加 `target="_blank" rel="noopener"`，在新分頁開啟；站內連結（相對路徑或 `rockfear.github.io/hsebeacon`）維持原分頁。
+- 所有指向站外的連結（官方來源、Portaly 贊助、分享按鈕、文獻連結等）一律加 `target="_blank" rel="noopener"`，在新分頁開啟；站內連結（相對路徑或 `hsebeacon.com`）維持原分頁。
 - 每週新增一期或新專文時，推送前用下列指令檢查，結果應為 0：
-  `python3 -c "import re,glob;print(sum(1 for f in glob.glob('*.html')+glob.glob('en/*.html') for m in re.finditer(r'<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>',open(f).read()) if 'rockfear.github.io/hsebeacon' not in m.group(1) and 'target=\"_blank\"' not in m.group(0)))"`
+  `python3 -c "import re,glob;print(sum(1 for f in glob.glob('*.html')+glob.glob('en/*.html') for m in re.finditer(r'<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>',open(f).read()) if 'hsebeacon.com' not in m.group(1) and 'target=\"_blank\"' not in m.group(0)))"`

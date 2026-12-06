@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rockfear.github.io/hsebeacon/sitemap.xml
+Sitemap: https://hsebeacon.com/sitemap.xml
