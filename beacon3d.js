@@ -22,6 +22,7 @@
     { ch: 't', short: '日本', kind: 'official', title: '日本：冬季防災訊息與旋轉軸捲入移送案', meta: '第 05 期 · 11/25–27 公告', text: '鹿兒島勞動局公告因涉嫌未防止旋轉軸捲入而移送案件，不能將移送視為定罪或改善完成。北海道及岡山勞動局公布冬季防災相關訊息。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
     { ch: 't', short: '挪威', kind: 'official', title: '挪威：Havtil 稽核 Goliat FPSO 工作環境', fig: '7 項', figLabel: '缺失', meta: '第 05 期 · 11/26 公布', text: '涵蓋化學健康危害、心理社會環境、控制室工作安排、員工參與及工時管理。回覆期限日期應向原報告確認，尚無缺失已結案的證據。', href: 'issue-05.html#regions', cta: '看第 05 期區域動向' },
 
+    { ch: 'p', short: '應變閉環', kind: 'analysis', title: '警報響了，然後呢？', meta: '專文 · 2026.12.06', text: '從 Bed Down 的開門連鎖、Amarsul 的獨作警報與 Iowa 的監測數據，談偵測、控制與救援三層閉環，並把應變時間拆成六段來驗證。', href: 'article-05.html', cta: '閱讀全文' },
     { ch: 'p', short: '控制層級', kind: 'analysis', title: '提醒了一百次，為什麼事故還是發生？', meta: '專文 · 2026.11.03', text: '從「叫人小心」到「讓系統不容易出錯」。用米德爾頓酒廠卸桶案例，談控制層級、工程控制與一線參與設計。', href: 'article-01.html', cta: '閱讀全文' },
     { ch: 'p', short: '有效性驗證', kind: 'analysis', title: '風機基礎撐過第一個冬天，為什麼還要回去量？', meta: '專文 · 2026.11.18', text: '用 Rampion 礁體方塊試點拆解三條驗證軌道，再談 CAPA 從執行完成、功能有效到持續有效。', href: 'article-02.html', cta: '閱讀全文' },
     { ch: 'p', short: '結案判斷', kind: 'analysis', title: '濃度降了，真的可以結案了嗎？', meta: '專文 · 2026.11.24', text: '用甲醇排氣改善、York 土壤整治與英格蘭 PFAS 監測，把「完成」和「有效」分開，先定義範圍、驗證效果、安排追蹤。', href: 'article-03.html', cta: '閱讀全文' },

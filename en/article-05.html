@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The alarm went off. Then what? | HSE Beacon</title>
+  <meta name="description" content="Technology helps us spot abnormalities sooner, but not necessarily stop danger. Using a jam interlock at Bed Down, lone-worker alarms at Amarsul and monitoring data from Iowa, this essay looks at a three-layer loop of detection, control and rescue, and how to break down response time.">
+  <link rel="alternate" hreflang="zh-Hant-TW" href="https://rockfear.github.io/hsebeacon/article-05.html">
+  <link rel="alternate" hreflang="en" href="https://rockfear.github.io/hsebeacon/en/article-05.html">
+  <link rel="alternate" hreflang="x-default" href="https://rockfear.github.io/hsebeacon/article-05.html">
+  <link rel="canonical" href="https://rockfear.github.io/hsebeacon/en/article-05.html">
+  <meta name="theme-color" content="#1b2a33">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HSE Beacon">
+  <meta property="og:title" content="The alarm went off. Then what?">
+  <meta property="og:description" content="From &quot;we bought the sensors&quot; to &quot;the danger actually stopped&quot;: rethinking the closed loop in safety technology">
+  <meta property="og:url" content="https://rockfear.github.io/hsebeacon/en/article-05.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%231b2a33%22/%3E%3Cg transform=%22translate(13 12) scale(.74)%22 fill=%22%23eef1f2%22 color=%22%23eef1f2%22%3E%3Cpath d=%22M46.5 30 L53.5 30 L57 90 L43 90 Z%22 fill=%22%23eef1f2%22%3E%3C/path%3E%3Crect x=%2241%22 y=%2268%22 width=%2218%22 height=%2222%22 fill=%22%23c9a46a%22%3E%3C/rect%3E%3Cpath d=%22M55.5 27.0 L52.6 2.0 L50.0 0.5 L47.4 2.0 L44.5 27.0 Z%22 fill=%22%23eef1f2%22%3E%3C/path%3E%3Cpath d=%22M47.2 31.8 L70.4 41.8 L72.9 40.2 L73.0 37.2 L52.8 22.2 Z%22 fill=%22%23eef1f2%22%3E%3C/path%3E%3Cpath d=%22M47.2 22.2 L27.0 37.2 L27.1 40.2 L29.6 41.8 L52.8 31.8 Z%22 fill=%22%23eef1f2%22%3E%3C/path%3E%3Ccircle cx=%2250%22 cy=%2227%22 r=%227%22 fill=%22%23eef1f2%22%3E%3C/circle%3E%3C/g%3E%3C/svg%3E">
+  <meta property="og:image" content="https://rockfear.github.io/hsebeacon/assets/article-05-hero-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../vendor/ul-icons.css">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Article", "headline": "The alarm went off. Then what?", "alternativeHeadline": "From \"we bought the sensors\" to \"the danger actually stopped\": rethinking the closed loop in safety technology", "image": "https://rockfear.github.io/hsebeacon/assets/article-05-hero-en.png", "inLanguage": "en", "datePublished": "2026-12-06", "articleSection": "Risk in Practice", "author": {"@type": "Organization", "name": "HSE Beacon"}, "publisher": {"@type": "Organization", "name": "HSE Beacon"}, "mainEntityOfPage": "https://rockfear.github.io/hsebeacon/en/article-05.html", "translationOfWork": "https://rockfear.github.io/hsebeacon/article-05.html"}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 100 88" aria-hidden="true" focusable="false"><path d="M60 66 L100 56 L100 76 Z" fill="#c9a46a" opacity="0.42"></path><path d="M48 30 L52 30 L54.2 84 L45.8 84 Z" fill="currentColor"></path><rect x="44" y="66" width="12" height="18" fill="#c9a46a"></rect><rect x="55.5" y="63" width="5" height="6" rx="1" fill="#c9a46a"></rect><path d="M53.2 27.0 L51.2 3.0 L50.0 1.5 L48.8 3.0 L46.8 27.0 Z" fill="currentColor"></path><path d="M48.4 29.8 L70.2 40.0 L72.1 39.8 L71.4 38.0 L51.6 24.2 Z" fill="currentColor"></path><path d="M48.4 24.2 L28.6 38.0 L27.9 39.8 L29.8 40.0 L51.6 29.8 Z" fill="currentColor"></path><rect x="46" y="24" width="13" height="6" rx="1.5" fill="currentColor"></rect><circle cx="50" cy="27" r="4.2" fill="currentColor"></circle><circle cx="56" cy="21.5" r="2.2" fill="#b5503a"></circle><path d="M22 84 H78" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg><span class="brand-name">HSE Beacon</span> <span lang="zh-Hant-TW">環安衛航標</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./#briefings">HSE Trends</a>
+      <a href="./#practice" aria-current="true">Risk in Practice</a>
+      <a href="behavior.html">Behavioral Safety</a>
+      <a href="./#about">About</a>
+      <a class="lang-switch" href="../article-05.html" hreflang="zh-Hant-TW" lang="zh-Hant-TW">中文</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main" class="wrap">
+  <article class="article">
+    <header>
+      <p class="eyebrow">Risk in Practice / Issue 05 essay</p>
+      <h1>The alarm went off. Then what?</h1>
+      <p class="deck">From "we bought the sensors" to "the danger actually stopped": rethinking the closed loop in safety technology</p>
+      <p class="byline"><span class="src analysis">Author's analysis</span><time datetime="2026-12-06">2026.12.06</time><span>About 16 minutes</span></p>
+      <p class="note translated">Translated from the author's Chinese original. <a href="../article-05.html" hreflang="zh-Hant-TW" lang="zh-Hant-TW">閱讀中文原文</a></p>
+    </header>
+
+    <section class="share share-top" aria-label="Share this article">
+      <span class="share-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ul-i label-ico ul-broadcast" aria-hidden="true" focusable="false"><circle class="d" cx="12" cy="12" r="1.75" fill="currentColor" stroke="none"/><path class="a1" d="M8.6 8.6a4.8 4.8 0 0 0 0 6.8M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path class="a2" d="M5.8 5.8a8.8 8.8 0 0 0 0 12.4M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>
+Share this article</span>
+      <a class="share-btn" data-share="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook"><span class="share-ico ico-facebook" aria-hidden="true"></span></a>
+      <a class="share-btn" data-share="line" href="https://line.me/" target="_blank" rel="noopener" aria-label="Share on LINE" title="LINE"><span class="share-ico ico-line" aria-hidden="true"></span></a>
+      <button class="share-btn" type="button" data-share="instagram" aria-label="Share on Instagram (opens the share menu on phones)" title="Instagram"><span class="share-ico ico-instagram" aria-hidden="true"></span></button>
+      <button class="share-btn" type="button" data-share="copy" aria-label="Copy link" title="Copy link"><span class="share-ico ico-copy" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+      <span class="share-status" role="status" aria-live="polite"></span>
+    </section>
+
+    <figure class="hero-fig">
+      <img src="../assets/article-05-hero-en.png" width="1200" height="630" alt="The alarm went off. Then what? A red alert passes through four nodes, detect, acknowledge, respond and control, and ends at a person who is safe.">
+    </figure>
+
+    <h2>An alarm at 3 a.m., and "no response" on the screen</h2>
+    <p>It's 3 a.m., and the machinery on site is still running.</p>
+    <p>A night-shift operator is doing a routine patrol along a conveyor. As he passes one section, he slips and falls.</p>
+    <p>A few seconds later, the smart wearable he's carrying detects something wrong, raises an alarm and sends a distress signal to the central control room.</p>
+    <p>On the quiet monitoring screen, a red warning symbol suddenly lights up.</p>
+    <p>The technology seems to have done its job perfectly.</p>
+    <p>It detected the abnormality.</p>
+    <p class="pull">But then what?</p>
+    <ul class="list">
+      <li>Does the person on duty know which section of conveyor the worker is lying beside?</li>
+      <li>Do they know who nearby could help straight away?</li>
+      <li>If there's no answer on the radio, who should they call next?</li>
+      <li>And before rescuers arrive, has the conveyor that could endanger the worker actually stopped, or is it still running to the production plan?</li>
+    </ul>
+    <p>This night-shift scene is invented, but it exposes a very real management blind spot in modern safety technology.</p>
+    <p>We invest heavily so that equipment detects problems sooner, but we don't necessarily put the same effort into designing every action that should follow.</p>
+    <p>At Bed Down LLP, a British maker of animal bedding, there was an injury that deserves careful thought.</p>
+    <p>A large wood-shaving machine on site kept jamming.</p>
+    <p>When an operator opened the steel inspection door to clear the blockage, the cutting head inside was still turning.</p>
+    <p>Because the door had no suitable safety interlock, the operator came into contact with dangerous moving parts while dealing with the problem, and ended up losing two fingers.</p>
+    <p>The accident made me think of a question.</p>
+    <p>When we design a machine, we usually spend a lot of time thinking about how it should run normally.</p>
+    <p>But do we spend as much time thinking about what people will do when it isn't running normally?</p>
+    <ul class="list">
+      <li>When it jams, people will try to clear it.</li>
+      <li>When a sensor fails, people will try to reset it.</li>
+      <li>When communication drops, people will look for another way to get in touch.</li>
+      <li>When production falls behind, people will try to get the equipment running again.</li>
+    </ul>
+    <p>None of this is an unpredictable exception. These are reasonably foreseeable situations in everyday work.</p>
+    <p class="pull">Truly mature safety design considers not only how equipment runs normally, but how people can step in safely when things stop being normal.</p>
+
+    <h2>Why are we getting better at spotting danger, but not necessarily at stopping it?</h2>
+    <p>In recent years, HSE management has seen more and more eye-catching technology.</p>
+    <p>Smart helmets, vital-sign monitors, AI image recognition, gas detectors, vibration monitoring and all kinds of real-time dashboards.</p>
+    <p>These tools give us a chance to see risks we used to miss, and to see them sooner.</p>
+    <p>But I wonder if you've noticed something.</p>
+    <p>Once a company brings in new safety technology, it's easy to feel safer about the original risk simply because we have more data, faster alarms and better-looking screens.</p>
+    <p>Is that feeling of safety backed by enough evidence?</p>
+    <p>I think there are at least three management blind spots to watch out for.</p>
+
+    <h3>Blind spot 1: Treating abnormal work as an exception outside the design</h3>
+    <p>Many machines have a reasonable level of safeguarding when they're running normally.</p>
+    <p>Guards keep people away from rotating parts, exclusion zones keep people out of danger areas, and automation reduces direct exposure to hazards.</p>
+    <p>But when equipment jams, breaks down, or needs cleaning, adjustment or repair, the working conditions can change.</p>
+    <p>People may need to open guards, enter areas they normally wouldn't, or get close to moving parts they never touch during normal running.</p>
+    <p>These are the moments that really test safety design.</p>
+    <p>If a machine is only safe when it's running perfectly, what we've designed may be a safety system that only works under ideal conditions.</p>
+    <p>From a behavioural science point of view, repeated jams also gradually shape how operators work.</p>
+    <p>Suppose every jam means spending a lot of time shutting down, isolating and restarting.</p>
+    <p>Reaching in to clear the blockage directly gets production going again much faster.</p>
+    <p>If doing it that way hasn't hurt anyone the last few times, employees may gradually come to see it as an acceptable habit.</p>
+    <p>Applying the <a href="sbs-01.html">ABC model</a> introduced in the previous essay:</p>
+    <div class="table-wrap">
+      <table class="table">
+        <caption>ABC model: how equipment problems might be handled</caption>
+        <thead><tr><th scope="col">ABC model</th><th scope="col">Possible situation when handling equipment problems</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">A: Antecedent</th><td>Repeated jams, production pressure, time-consuming shutdown procedures</td></tr>
+          <tr><th scope="row">B: Behavior</th><td>Reaching into the equipment without completing the necessary isolation</td></tr>
+          <tr><th scope="row">C: Consequence</th><td>Production restarts quickly, less waiting, delays avoided for now</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>If these outcomes make the behaviour more likely next time, the organisation may be unintentionally reinforcing an unsafe way of working.</p>
+    <p>This isn't a behavioural cause established in the Bed Down LLP case. It's a line of behavioural analysis worth checking through site observation and interviews.</p>
+    <p>Of course we still need employees to follow safety procedures.</p>
+    <p>But if the equipment breaks down often, the way problems are handled is unreasonable, and working safely carries extra time and performance pressure, then simply reminding people to be careful may not solve the problem.</p>
+    <p>The more useful question is whether equipment and process design can reduce people's contact with hazardous energy.</p>
+
+    <h3>Blind spot 2: Treating a notification as a completed response</h3>
+    <p>Think about your own phone.</p>
+    <p>How many emails, messages, calendar reminders and app notifications show up on your screen every day?</p>
+    <p>At first, we may read every one carefully.</p>
+    <p>But as they multiply, and many turn out not to matter, we gradually start ignoring them.</p>
+    <p>Sometimes we swipe a notification away before we've even read it.</p>
+    <p>Something similar can happen in industrial control rooms and safety monitoring systems.</p>
+    <p>When alarms come often, and many are false, duplicated or don't need immediate action, operators may gradually become less sensitive to them.</p>
+    <p>This is what human factors and safety management call alarm fatigue.</p>
+    <p>It isn't just a lack of vigilance.</p>
+    <p>It may also mean the alarm system as a whole hasn't properly accounted for the limits of human attention, signal priority, and what the receiver can actually do.</p>
+    <p>If, every time an alarm goes off, the person on duty has to work out from scratch:</p>
+    <ul class="list">
+      <li>Is this real, or is the sensor playing up again?</li>
+      <li>Which department should I tell?</li>
+      <li>Where exactly is it?</li>
+      <li>Is this even my responsibility?</li>
+    </ul>
+    <p>Then although technology has shortened the time to detect a problem, we may be adding the delay back during the judging and coordinating that follows.</p>
+    <p class="pull">Detection is not the same as stopping, and notification is certainly not the same as rescue.</p>
+    <p>An alarm is just information.</p>
+    <p>What actually changes the risk is the action that information triggers.</p>
+
+    <h3>Blind spot 3: Treating monitoring data as complete proof of safety</h3>
+    <p>A controlled detonation in Iowa to dispose of deteriorated lead azide offers another angle worth considering.</p>
+    <p>After the disposal, initial environmental monitoring showed no lead detected in air monitoring or in the 38 water samples analysed so far.</p>
+    <p>That's a result worth taking seriously.</p>
+    <p>But "not detected" doesn't mean the contaminant is definitely absent, nor that every potentially affected area and environmental medium has been checked.</p>
+    <p>Some homes were still waiting to be sampled, and confirmation for other media wasn't yet complete.</p>
+    <p>This case and machine alarms look like two different things, but they rest on the same management principle.</p>
+    <p>A sensor can only tell us what it measured at a particular place, at a particular time, under particular conditions.</p>
+    <p>Whether that information can support the next management decision still depends on understanding its scope and the limits of the evidence.</p>
+    <p>A green light on the screen doesn't necessarily mean every risk is under control.</p>
+    <p>A red light on the screen doesn't mean the danger has been stopped either.</p>
+    <p class="pull">Technology lets us see risk, but between seeing risk and controlling it there is still a distance that has to be carefully designed.</p>
+
+    <h2>Redesigning a three-layer loop of detect, control and rescue, from the Amarsul case in Portugal</h2>
+    <p>Amarsul, a municipal waste management company in Portugal, has around 415 employees.</p>
+    <p>In waste processing, machinery, conveyors, noise, shift work and some lone working all need careful risk management.</p>
+    <p>Especially when people work alone, if someone suddenly falls, loses consciousness or for some other reason can't call for help, there may be no colleague nearby to notice.</p>
+    <p>Amarsul's lone-worker alarm measures point in a direction worth learning from.</p>
+    <p>The value of safety technology shouldn't stop at whether a device can raise an alarm. It should extend to how the whole work system receives, understands and responds to that signal.</p>
+    <p>Looking at Amarsul's lone-worker alarm practice alongside the Bed Down LLP machine-guarding accident, I think we can draw out three complementary layers of safety design.</p>
+
+    <h3>Layer 1: Control the hazardous energy instead of waiting for people to react</h3>
+    <p>The Bed Down LLP accident makes us think again about the importance of safety interlocks.</p>
+    <p>Suppose a machine has a guard door that keeps people away from dangerous parts while it runs normally.</p>
+    <p>When that door is opened, the safety system should trigger suitable safety functions based on the risk assessment and applicable machinery safety requirements.</p>
+    <p>For example, stopping hazardous motion, keeping the door locked until the hazard has gone, and preventing unexpected restart.</p>
+    <p>The core value of these measures is reducing reliance on people's split-second judgement and reaction speed.</p>
+    <p>Rather than waiting for the operator to remember to stop the machine, the design itself actively limits the hazardous state.</p>
+    <p>However, a safety interlock and hazardous energy isolation are two different things.</p>
+    <p>A machine that has stopped doesn't mean all hazardous energy has gone.</p>
+    <p>Rotating parts may still have residual momentum, and there may be stored electrical, hydraulic, pneumatic, gravitational or other energy.</p>
+    <p>When people need to clear blockages, carry out maintenance or enter a danger zone, they still need to complete the necessary energy isolation, lockout/tagout (LOTO) and verification of a safe state, according to the risk and the applicable procedure.</p>
+    <p>We can't assume that because an interlock is fitted, abnormal interventions no longer need energy isolation.</p>
+    <p>Likewise, a fall alarm on a lone-worker wearable can't be treated as a machine shutdown control with safety integrity unless the safety function has been designed and validated.</p>
+    <p>Different alarms need different control strategies.</p>
+    <p>After the accident, Bed Down LLP fitted a door interlock and was fined by the regulator. But there's no available measurement of stopping time, nor data on long-term accident rates.</p>
+    <p>So we can endorse the direction of the improvement, but we can't claim every risk from the machine is now under control.</p>
+    <p>This echoes the point made in HSE Beacon's <a href="article-01.html">first essay</a>.</p>
+    <p class="pull">Good safety design doesn't ask people to always remember to avoid danger. It makes it as hard as possible for danger to reach people through foreseeable human error.</p>
+
+    <h3>Layer 2: Give alarms a location, an owner and a next action</h3>
+    <p>Amarsul's lone-worker alarms point to another important management direction.</p>
+    <p>When a wearable detects that someone is in trouble, the alarm shouldn't only tell the receiver:</p>
+    <p>"Someone may have had an accident."</p>
+    <p>It also needs to give enough information to support a response.</p>
+    <ul class="list">
+      <li>Who raised the alarm?</li>
+      <li>Where was their last confirmed location?</li>
+      <li>What equipment and hazards are nearby?</li>
+      <li>Who is responsible for receiving and acknowledging the alarm?</li>
+      <li>If the first receiver doesn't respond, is there a backup or escalation?</li>
+    </ul>
+    <p>Especially in large plants, offshore installations, turbine towers or multi-storey workplaces, knowing someone needs help and knowing where to go to help them are completely different things.</p>
+    <p>Location information also has to reflect the real environment.</p>
+    <p>In steel structures, underground spaces or indoor areas, positioning accuracy and communication quality may be limited.</p>
+    <p>So it isn't enough to confirm the device works in the office. We have to verify that, in the actual work area, it gives enough information to support a rescue.</p>
+    <p>I'd suggest that the response design for any lone-worker alarm system should include at least the following states.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <caption>Six response states for a lone-worker alarm</caption>
+        <thead><tr><th scope="col">Alarm state</th><th scope="col">What the system needs to confirm</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Detected</th><td>Did the device correctly identify the abnormality?</td></tr>
+          <tr><th scope="row">Delivered</th><td>Did the alarm reach the designated receiver?</td></tr>
+          <tr><th scope="row">Acknowledged</th><td>Has someone clearly taken responsibility for the response?</td></tr>
+          <tr><th scope="row">Responding</th><td>Have suitable response resources been sent?</td></tr>
+          <tr><th scope="row">On Scene</th><td>Has the person been found and the hazards on site confirmed?</td></tr>
+          <tr><th scope="row">Controlled</th><td>Have the necessary safety controls and rescue been completed?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>This is a management framework suggested in this essay, not a six-stage alarm standard that Amarsul has formally adopted.</p>
+    <p>What I want to stress is that an alarm being read, an alarm being acknowledged, and the response on site being completed should be treated as different management states.</p>
+    <p>If the alarm disappears from the screen as soon as the receiver presses "acknowledge", but the person on site still hasn't had help, then what we've completed may only be an operation in an information system.</p>
+    <p class="pull">Not an actual rescue.</p>
+
+    <h3>Layer 3: Make the real workplace the test bed for technology</h3>
+    <p>Another lesson from the Amarsul case is that employees took part in testing and using the devices, and their feedback was used to improve the alarm system.</p>
+    <p>Whether a safety technology works under ideal conditions and whether it keeps working in a real workplace are often two different questions.</p>
+    <p>In the office, the alarm may be perfectly clear.</p>
+    <p>But with machinery running all around, can people still recognise the warning?</p>
+    <p>In the daytime, there are enough supervisors to help.</p>
+    <p>At 3 a.m., does the night shift have the same ability to respond?</p>
+    <p>When fully charged, the device works fine.</p>
+    <p>But when the battery is low, communication drops or the device fails, can the system recognise those failure states in time?</p>
+    <p>A product datasheet can't answer these questions.</p>
+    <p>They have to be confirmed step by step through suitable field tests, simulated drills and feedback from real use.</p>
+    <p>The published Amarsul case lists fewer false alarms and faster calls for help as qualitative improvements, but gives no figures for the fall in false alarms or the reduction in rescue time.</p>
+    <p>So we can't claim these measures achieved any particular percentage improvement.</p>
+    <p>Still, they point to an important management direction:</p>
+    <p class="pull">Don't just test whether the sensor can send a signal. Test whether the whole work system can complete the response.</p>
+    <p>This echoes the verification of effectiveness discussed in our <a href="article-02.html">second essay</a>.</p>
+    <ul class="list">
+      <li>Installation is an engineering result.</li>
+      <li>A successfully raised alarm is a functional result.</li>
+      <li>A person getting timely, appropriate help when they need it is the safety result we actually want.</li>
+    </ul>
+
+    <h2>How far is it from the alarm sounding to the risk being under control?</h2>
+    <p>In offshore wind operations and maintenance (O&amp;M), I regularly review contractors' risk assessments and method statements (RAMS) and emergency response plans (ERP).</p>
+    <p>These documents usually set out the work risks, controls, emergency contacts and the response process if something goes wrong.</p>
+    <p>But there's one question I think deserves more attention in document reviews and emergency drills.</p>
+    <p class="pull">Once the first abnormal signal appears, how many steps, and how much time, does it take before the risk on site is actually under control?</p>
+
+    <h3>Don't just ask whether there's a rescue plan. Ask how the rescue plan starts</h3>
+    <p>Suppose a risk assessment allows a technician to work alone under certain conditions.</p>
+    <p>If he suddenly loses consciousness in a turbine tower or nacelle, can the emergency response plan still start smoothly?</p>
+    <p>We can ask a few more questions.</p>
+    <ul class="list">
+      <li>If the technician can no longer use the radio, how does the system detect a problem?</li>
+      <li>If there are communication blackspots on site, is there another reliable way to make contact?</li>
+      <li>If the first person receiving the alarm doesn't respond, who takes over?</li>
+      <li>Do rescuers have the qualifications, equipment and capability to enter that area?</li>
+      <li>How long does it take from receiving the alarm, mobilising people and transferring by vessel, to reaching the actual work location?</li>
+      <li>If the sea state, weather or equipment status changes, does the planned rescue time still hold?</li>
+    </ul>
+    <p>Of course, if the risk assessment shows a task can't be adequately controlled as lone work, then giving the worker an alarm wearable is no reason to turn a task unsuited to lone working into lone work.</p>
+    <p class="pull">Technology can't become an excuse for lowering existing safety requirements.</p>
+
+    <h3>Break the response time down</h3>
+    <p>In emergency drills, we usually record when the drill starts and ends.</p>
+    <p>But knowing only how long the whole drill took may still not tell us where the real bottleneck is.</p>
+    <p>I'd suggest breaking the response into time segments that can be observed separately.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <caption>Six segments of response time</caption>
+        <thead><tr><th scope="col">Time segment</th><th scope="col">What it verifies</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Event to successful detection</th><td>Sensing and recognition of abnormalities</td></tr>
+          <tr><th scope="row">Detection to alarm delivered</th><td>Reliability of communications</td></tr>
+          <tr><th scope="row">Alarm delivered to acknowledged</th><td>Availability and responsibility of the receiver</td></tr>
+          <tr><th scope="row">Acknowledged to response started</th><td>Decision-making and mobilisation of resources</td></tr>
+          <tr><th scope="row">Response started to arrival on scene</th><td>Transport, access and reach of rescue</td></tr>
+          <tr><th scope="row">Arrival to control or rescue</th><td>On-site control and rescue capability</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These segments don't necessarily happen strictly in sequence.</p>
+    <p>Some equipment safety functions may act before the alarm is even delivered, and on-site control and rescue may happen at the same time.</p>
+    <p>But recording each segment separately helps us see which link the delay actually comes from.</p>
+    <ul class="list">
+      <li>If the problem is communication, we need to improve reliability.</li>
+      <li>If the problem is unclear responsibility for receiving alarms, we need to redesign the management process.</li>
+      <li>If the problem is rescue resources being too far away, we need to reassess work arrangements and resourcing, or even whether the task should go ahead under the original conditions.</li>
+    </ul>
+    <p>None of these can be solved entirely with more training.</p>
+    <p>Nor can they be solved entirely by buying more advanced sensors.</p>
+
+    <h3>Don't always rehearse the perfect script</h3>
+    <p>If every emergency drill happens in good weather, with working communications, plenty of people, and every participant knowing what comes next, what we're verifying may only be how the system works under ideal conditions.</p>
+    <p>What really needs testing is whether the system still has enough response capability when one of those conditions fails.</p>
+    <p>For example, in drills that have been risk-assessed and safely arranged in advance, introduce simulated communication loss, a main route that can't be used, a first receiver who doesn't answer, or rescue resources that aren't immediately available.</p>
+    <p>These controlled variables show whether the backup arrangements actually work.</p>
+    <p>Of course, drills shouldn't add realism by actually disabling safety equipment, blocking necessary escape routes, or exposing participants to unnecessary hazards.</p>
+    <p>The point of a drill is to find a system's weaknesses under safe conditions, not to create a new danger in order to test it.</p>
+
+    <h3>Seeing alarms and behaviour again through SBS</h3>
+    <p>In the essays on <a href="behavior.html">Systemic Behavioral Safety (SBS)</a>, we used behavioural science and BBS to discuss organisational silence and to set out a research direction.</p>
+    <p>Applying that perspective to alarm management, we find that an alarm is itself an antecedent to behaviour.</p>
+    <p>When an alarm sounds, people may acknowledge it, report it, stop equipment, evacuate or carry out a rescue.</p>
+    <p>But whether those actions happen smoothly still depends on working conditions at several levels.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <caption>The five SBS levels applied to alarm and response systems</caption>
+        <thead><tr><th scope="col">SBS level</th><th scope="col">What to observe in alarm and response systems</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Individual &amp; behavior</th><td>Do people understand what the alarm means and what response is required?</td></tr>
+          <tr><th scope="row">Task &amp; work environment</th><td>Is the alarm easy to recognise? Are location and communications reliable?</td></tr>
+          <tr><th scope="row">Team &amp; social norms</th><td>Does the team take abnormal signals seriously, or tend to ignore them first?</td></tr>
+          <tr><th scope="row">Management &amp; resources</th><td>Is responsibility for receiving alarms clear? Are there enough response resources?</td></tr>
+          <tr><th scope="row">Organizational governance</th><td>Are alarms, critical controls and rescue capability verified regularly?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Suppose an alarm system often gives false alarms.</p>
+    <p>Every time the person on duty handles one properly, it takes extra time, only to find no action was needed.</p>
+    <p>Simply silencing the alarm, on the other hand, usually gets them back to their work faster.</p>
+    <p>Over time, the organisation may unintentionally create conditions that favour ignoring alarms.</p>
+    <p>That doesn't mean all alarm fatigue can be explained by a single reinforcement mechanism.</p>
+    <p>But it reminds us that alarm design isn't only a technical question of sensors, software and communications. It's also a question of human factors and behavioural design.</p>
+    <p>If an alarm requires people to go through too much unnecessary judging, contacting and coordinating before they can take the safety action that really matters, the system may have too much behavioural friction.</p>
+    <p>What we should reduce are unnecessary obstacles to action, not necessary safety checks.</p>
+    <p>That's one reason I think SBS is worth continuing to study.</p>
+    <p>As well as observing whether people respond to alarms correctly, it lets us examine whether the whole system gives them the conditions to respond correctly.</p>
+
+    <h3>In daily life, do we also have too many alarms without a closed loop?</h3>
+    <p>This doesn't only apply to industrial safety.</p>
+    <p>Every day we use calendars, to-do lists, alarm clocks and all kinds of reminders, hoping to get things done more efficiently.</p>
+    <p>Yet, interestingly, more reminders don't necessarily make things easier to finish.</p>
+    <p>Suppose I want to spend thirty minutes every morning reading a professional book.</p>
+    <p>I can set a reminder on my phone.</p>
+    <p>When the time comes, a notification pops up:</p>
+    <p>"Reading time."</p>
+    <p>But then I still have to put down what I'm doing, close other apps, find the book and decide whether to start reading.</p>
+    <p>The reminder only makes me remember.</p>
+    <p>It doesn't actually make it easier to start.</p>
+    <p>What if I redesigned the process?</p>
+    <p>For example, leave the book on the desk the night before, and at reading time have the phone switch to focus mode automatically, silence non-essential notifications, and make the reading material the easiest thing to reach.</p>
+    <p>Now the reminder isn't just a reminder.</p>
+    <p>It also becomes the signal that switches the environment and starts the action.</p>
+    <p>From a behavioural science point of view, we can make the behaviour we want easier by designing the environment, reducing friction and building a clear link between situation and action.</p>
+    <p>Of course, personal productivity tools can't be compared with industrial safety interlocks that carry safety-integrity requirements.</p>
+    <p>But they share a design principle worth thinking about.</p>
+    <p>If we want a signal to lead to action, we shouldn't design only the signal. We should also design the environment and the path to action that follow it.</p>
+    <p class="pull">A good reminder doesn't just help people remember what to do. It makes the next right action easier to start.</p>
+
+    <h2>The end point of technology isn't a red light on a screen</h2>
+    <p>Havtil, Norway's offshore industry regulator, audited the working environment on the Goliat FPSO, a floating production, storage and offloading installation. The audit offers another angle worth considering.</p>
+    <p>When we look at the control room's working environment, workload, working hours and related management arrangements, we're also examining a very important part of the whole monitoring and response system.</p>
+    <p class="pull">People.</p>
+    <p>Even with advanced control systems, real-time monitoring and full alarm functions, a company still needs to consider whether the people receiving this information have enough attention, time, capability and resources to respond properly.</p>
+    <p>If a control room asks operators to handle large amounts of information without sensible alarm prioritisation, technology may simply concentrate more judgement load on people.</p>
+    <p>If the night shift has to handle emergencies while tired, with limited communications and too few resources, we can't expect overall response capability to improve just by adding more alarm devices.</p>
+    <p>Back to that control room at 3 a.m.</p>
+    <p>A red warning appears on the screen again.</p>
+    <p>But this time, the system doesn't just show an abnormal signal.</p>
+    <ul class="list">
+      <li>It gives a location people can confirm.</li>
+      <li>The designated receiver immediately takes responsibility for the response.</li>
+      <li>The necessary equipment safety functions activate under conditions that were designed and verified in advance.</li>
+      <li>Rescuers get information on the hazards on site and start to mobilise.</li>
+      <li>If the first channel gets no response, the backup kicks in under pre-set conditions.</li>
+    </ul>
+    <p>And the response isn't treated as complete just because someone pressed "acknowledge".</p>
+    <p>Only when the people involved confirm that the hazards on site are properly controlled, the affected person has the help they need, and the conditions for recovery and restart have been checked, is the response loop truly closed.</p>
+    <p>That's the kind of safety technology I hope to see.</p>
+    <p>Looking back at earlier HSE Beacon essays, we've discussed using engineering error-proofing to reduce reliance on people's vigilance, verifying that controls are effective, drawing the boundaries for closing out improvements, and helping organisations hear real risk signals.</p>
+    <p>This time, we ask a further question:</p>
+    <p class="pull">Once a risk signal has appeared, is the whole system able to catch it?</p>
+    <p>These five questions all point to the same management philosophy.</p>
+    <p>Safety isn't only a requirement on paper, nor only an individual's choice of behaviour.</p>
+    <p>It's a control system made up of equipment, the working environment, people, management decisions and organisational systems.</p>
+    <ul class="list">
+      <li>We buy sensors to detect abnormalities earlier.</li>
+      <li>We design safety interlocks to limit hazardous energy when needed.</li>
+      <li>We build emergency response plans so people get proper support when they most need it.</li>
+    </ul>
+    <p>And the real value of these measures can only be established, step by step, through verifying their effectiveness under real working conditions.</p>
+    <p>Next time a company is about to buy a new safety technology, I hope that as well as asking about its detection accuracy, battery life, communication range and how much data it collects, we also ask one more question:</p>
+    <p class="pull">"Once it detects danger, what happens next?"</p>
+    <p>Because the alarm going off has never been the end of risk management.</p>
+    <p>It's the moment the whole safety system is truly put to the test.</p>
+    <p>The best safety technology doesn't make the red light come on faster. It gives every alarm that matters a path to real risk control.</p>
+    <p>Where danger can be stopped by engineering design, let the system stop it first.</p>
+    <p>Where people still need to step in, let every second turn into effective response.</p>
+    <p>Because the end point of technology has never been that beautiful monitoring screen in the control room.</p>
+    <p class="pull">It's whether frontline workers get home safely.</p>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title" style="margin-top:0">Case sources and further reading</h2>
+      <h3>UK | Bed Down LLP machine-guarding prosecution</h3>
+      <p class="note">HSE press release, published 2026.11.24; the incident happened on 2024.05.01 and sentencing was on 2026.11.20.<span class="src official">Official source</span></p>
+      <ul>
+        <li><a href="https://press.hse.gov.uk/2026/11/24/fine-for-animal-bedding-manufacturer-after-worker-loses-fingers-in-machinery/" target="_blank" rel="noopener">HSE | Bed Down fine press release ↗</a></li>
+      </ul>
+      <h3>US | Initial environmental monitoring after the controlled detonation in Iowa</h3>
+      <p class="note">US EPA news release, published 2026.11.28; results for some homes and other media were still being verified.<span class="src official">Official source</span></p>
+      <ul>
+        <li><a href="https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled" target="_blank" rel="noopener">EPA | Initial water results news release ↗</a></li>
+      </ul>
+      <h3>Portugal | Amarsul lone-worker alarms and conveyor protection</h3>
+      <p class="note">EU-OSHA Healthy Workplaces good practice case, published 2025.05.14; reported results are qualitative.<span class="src official">Official source</span></p>
+      <ul>
+        <li><a href="https://healthy-workplaces.osha.europa.eu/ga/publications/portugal-digital-systems-occupational-safety-and-health-monitoring-prevention-and-alerting-waste-management" target="_blank" rel="noopener">EU-OSHA | Amarsul case page ↗</a></li>
+        <li><a href="https://healthy-workplaces.osha.europa.eu/sites/hwc/files/hwc/publication/gpa-case-study-2025-pt-amarsul_en.pdf" target="_blank" rel="noopener">EU-OSHA | Full case study (PDF) ↗</a></li>
+      </ul>
+      <h3>Norway | Havtil audit of the working environment on Goliat FPSO</h3>
+      <p class="note">Havtil audit report, published 2026.11.26, listing seven nonconformities.<span class="src official">Official source</span></p>
+      <ul>
+        <li><a href="https://www.havtil.no/en/supervision/audit-reports/2026/var-energi--goliat--working-environment/" target="_blank" rel="noopener">Havtil | Goliat working environment audit ↗</a></li>
+      </ul>
+      <h3>On this site</h3>
+      <ul>
+        <li><a href="issue-05.html#cases">Issue 05 | Case summaries and evidence status</a></li>
+        <li><a href="sbs-01.html">When BBS only watches employees, who watches the system?</a></li>
+        <li><a href="article-01.html">We've warned them a hundred times. Why do accidents still happen?</a></li>
+      </ul>
+      <p class="note">Editor's note: The opening night-shift scenario was written by the author as a hypothetical. The ABC analysis, six alarm states and response time segments are this essay's own analytical framework, not standards used by the agencies or companies above.</p>
+    </section>
+    <section class="share" aria-label="Share this article">
+      <span class="share-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ul-i label-ico ul-broadcast" aria-hidden="true" focusable="false"><circle class="d" cx="12" cy="12" r="1.75" fill="currentColor" stroke="none"/><path class="a1" d="M8.6 8.6a4.8 4.8 0 0 0 0 6.8M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path class="a2" d="M5.8 5.8a8.8 8.8 0 0 0 0 12.4M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>
+Share this article</span>
+      <a class="share-btn" data-share="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook"><span class="share-ico ico-facebook" aria-hidden="true"></span></a>
+      <a class="share-btn" data-share="line" href="https://line.me/" target="_blank" rel="noopener" aria-label="Share on LINE" title="LINE"><span class="share-ico ico-line" aria-hidden="true"></span></a>
+      <button class="share-btn" type="button" data-share="instagram" aria-label="Share on Instagram (opens the share menu on phones)" title="Instagram"><span class="share-ico ico-instagram" aria-hidden="true"></span></button>
+      <button class="share-btn" type="button" data-share="copy" aria-label="Copy link" title="Copy link"><span class="share-ico ico-copy" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+      <span class="share-status" role="status" aria-live="polite"></span>
+    </section>
+    <nav class="next" aria-label="Further reading">
+      <a href="issue-05.html#cases">← Issue 05: case summaries</a>
+      <a href="article-04.html">Previous essay: Everyone says it's fine. How does a manager know it really is? →</a>
+    </nav>
+  </article>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap bar"><span>HSE Beacon <span lang="zh-Hant-TW">環安衛航標</span></span><a class="support-link" href="https://portaly.cc/rockfear/support" rel="noopener" target="_blank">Support this site</a><a href="#main">Back to top ↑</a></div>
+</footer>
+<script>
+(function(){var b=document.getElementById('progress');if(!b)return;var tick=false;
+function u(){tick=false;var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')';}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(u);}},{passive:true});u();})();
+</script>
+<script src="../share.js" defer></script>
+</body>
+</html>

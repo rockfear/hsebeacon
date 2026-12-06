@@ -379,3 +379,4 @@ a.pillar:hover{border-color:var(--accent)}
 .core-q{padding:.7rem .9rem;background:var(--tint);font-weight:700}
 .core-q span{display:block;font-size:.78rem;color:var(--muted);font-weight:700;margin-bottom:.15rem}
 .core-cta{margin:0 0 1.25rem}
+.th-sub{display:block;font-weight:600;font-size:.85em;color:var(--muted)}
