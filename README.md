@@ -63,6 +63,9 @@
 - 新增屬於行為安全的專文時，更新專頁的「閱讀路線」，若對應實踐閉環的某一階段，也在該步驟下加「延伸」連結；規劃中的八個專題發布後改成連結。
 - 英文版沿用站內英式拼寫，但專有名詞與標語保留原文：Systemic Behavioral Safety、Behavior-Based Safety、Interlocking Behavioral Contingencies、"Beyond changing behavior, redesign the systems that shape it."
 
+- 專頁 `#lab` 區塊是「SBS Lab｜研究與實踐系列」：規劃中的付費進階專題（目前標示「籌備中」，尚未開放購買）。每個 Lab 專題延伸自一篇免費專文，列出研究內容與實踐工具；對應專文結尾用 `.next-topic` 導向 `behavior.html#lab`。
+- 專文內的知識圖用 `<figure class="model wide">` 內嵌 SVG（中英文各一份，顏色用 CSS 變數，手機寬度可橫向捲動）；figcaption 第一行 `<b>` 寫「知識圖 N｜圖名」，下方說明這是概念架構、不是特定機構的標準。五大支柱圖用 `.pillars5-fig`，不寫篇序。
+
 ## 對外連結
 
 - 所有指向站外的連結（官方來源、Portaly 贊助、分享按鈕、文獻連結等）一律加 `target="_blank" rel="noopener"`，在新分頁開啟；站內連結（相對路徑或 `hsebeacon.com`）維持原分頁。

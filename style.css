@@ -380,3 +380,35 @@ a.pillar:hover{border-color:var(--accent)}
 .core-q span{display:block;font-size:.78rem;color:var(--muted);font-weight:700;margin-bottom:.15rem}
 .core-cta{margin:0 0 1.25rem}
 .th-sub{display:block;font-weight:600;font-size:.85em;color:var(--muted)}
+/* 專文知識圖（第 05 篇起） */
+.model.wide{overflow-x:auto}
+.model.wide svg{max-width:640px}
+.model.wide figcaption{text-align:start;line-height:1.7}
+.model.wide figcaption b{display:block;color:var(--ink);margin-bottom:.15rem}
+.model .box.wk{fill:var(--card)}
+@media (max-width:640px){.model.wide svg{min-width:600px}}
+.pillars5-fig{margin:1.8rem 0;padding:1.1rem;background:var(--card);border:1px solid var(--line)}
+.pillars5-fig .eyebrow{margin:0}
+.p5-title{font-weight:800;font-size:1.1rem;margin:.1rem 0 .9rem}
+.pillars5{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}
+.pillars5 li{display:flex;flex-direction:column;gap:.3rem;padding:.75rem .7rem;background:var(--tint);border-top:3px solid var(--accent);font-size:.9rem;line-height:1.55}
+.pillars5 li span{font-size:.78rem;font-weight:800;color:var(--tag);letter-spacing:.04em}
+.pillars5 li a,.pillars5 li b{font-weight:800;color:var(--ink)}
+.pillars5 li em{font-style:normal;color:var(--muted);font-size:.85rem}
+.pillars5 li small{margin-top:auto;font-size:.75rem;font-weight:800;color:var(--accent)}
+.pillars5 li.on{background:var(--band);color:var(--band-ink)}
+.pillars5 li.on b{color:var(--band-ink)}.pillars5 li.on em{color:var(--band-muted)}
+.pillars5-fig figcaption{font-size:.85rem;color:var(--muted);margin-top:.7rem}
+@media (max-width:760px){.pillars5{grid-template-columns:1fr}.pillars5 li{border-top:0;border-left:3px solid var(--accent)}}
+/* SBS Lab */
+.lab{margin-top:1rem;padding:1.2rem 1.3rem;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent)}
+.lab h3{margin:.2rem 0 .2rem;font-size:1.25rem}
+.lab-kicker{font-size:.85rem;color:var(--muted);margin:0}
+.lab-sub{color:var(--muted);margin:0 0 1rem}
+.lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.lab-grid h4{margin:0 0 .4rem;font-size:.95rem}
+.lab-grid ul{margin:0;padding-left:1.2rem;line-height:1.75}
+.lab-note{margin:1rem 0 0;padding-top:.8rem;border-top:1px solid var(--line);font-size:.92rem}
+@media (max-width:640px){.lab-grid{grid-template-columns:1fr}}
+.pillars5 li.on span{color:var(--accent)}
+@media (min-width:761px){.pillars5 li a,.pillars5 li b{font-size:.88rem}}
