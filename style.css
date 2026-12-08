@@ -9,7 +9,7 @@
   --amber:#d6a878; --sky:#b3bec3;
   --font-body:system-ui,-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC","Heiti TC",sans-serif;
   --font-mono:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace;
-  --measure:48rem;
+  --measure:840px;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
