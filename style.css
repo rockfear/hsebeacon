@@ -415,3 +415,4 @@ a.pillar:hover{border-color:var(--accent)}
 /* 版權宣告 */
 .copyright{border-top:1px solid var(--line);padding:.75rem 0 1.4rem}
 .copyright p{margin:0;font-size:.8rem;line-height:1.7;color:var(--muted)}
+.copyright a{color:inherit;text-decoration:underline;text-underline-offset:2px}
