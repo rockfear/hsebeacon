@@ -416,3 +416,26 @@ a.pillar:hover{border-color:var(--accent)}
 .copyright{border-top:1px solid var(--line);padding:.75rem 0 1.4rem}
 .copyright p{margin:0;font-size:.8rem;line-height:1.7;color:var(--muted)}
 .copyright a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* 第 06 篇知識圖 */
+.model .ln.gap{stroke:#b5503a;stroke-width:2.5;stroke-dasharray:4 4}
+.model .t.warn{fill:#b5503a;font-size:13px;font-weight:800}
+.stack3{margin:1.8rem 0;padding:1.1rem;background:var(--card);border:1px solid var(--line)}
+.stack3 .eyebrow{margin:0}
+.stack3 .layers{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem}
+.stack3 .layers li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:.1rem 1rem;padding:.75rem .9rem;border-left:4px solid var(--accent);background:var(--tint)}
+.stack3 .layers li.lv3{background:var(--band);color:var(--band-ink);margin-inline:0}
+.stack3 .layers li.lv2{margin-inline:1.2rem}
+.stack3 .layers li.lv1{margin-inline:2.4rem}
+.stack3 .lv{grid-column:1/-1;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;color:var(--tag)}
+.stack3 .lv3 .lv{color:var(--accent)}
+.stack3 .layers b{font-size:1rem}
+.stack3 .layers em{font-style:normal;font-size:.88rem;color:var(--muted);grid-row:span 2}
+.stack3 .lv3 em{color:var(--band-muted)}
+.stack3 .layers q{quotes:none;font-size:.9rem;font-weight:700}
+.stack3 .neq{margin:.9rem 0 0;text-align:center;font-weight:800;letter-spacing:.02em}
+.stack3 figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem;line-height:1.7}
+.stack3 figcaption b{display:block;color:var(--ink)}
+@media (max-width:640px){.stack3 .layers li{grid-template-columns:1fr}.stack3 .layers em{grid-row:auto}.stack3 .layers li.lv2,.stack3 .layers li.lv1{margin-inline:0}}
+.pillars5.p6{grid-template-columns:repeat(3,1fr)}
+@media (max-width:760px){.pillars5.p6{grid-template-columns:1fr}}
+.model .t.st{text-anchor:start}
