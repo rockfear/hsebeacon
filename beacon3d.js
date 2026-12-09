@@ -22,6 +22,7 @@
     { ch: 't', short: '日本', kind: 'official', title: '日本：1–10 月職災速報', fig: '509 人', figLabel: '全產業死亡，年減 2.9%', meta: '第 06 期 · 統計頁 12/4 更新', text: '製造業死亡 92 人、年增 5.7%。均為速報、排除 COVID-19，並非 12 月新事故數或全年確定值。', href: 'issue-06.html#regions', cta: '看第 06 期區域動向' },
     { ch: 't', short: '挪威', kind: 'official', title: '挪威：Havtil 追蹤稽核 Hammerfest LNG 墜落後改善', meta: '第 06 期 · 12/3 公告 · 現場稽核 8/18–21', text: '已看到管理改變，仍有未落實事項。另 11/30 專文強調組織與 AI 變更風險。', href: 'issue-06.html#regions', cta: '看第 06 期區域動向' },
 
+    { ch: 'p', short: '現場適配', kind: 'analysis', title: '缺失結案了，為什麼現場仍不安全？', meta: '專文 · 2026.12.09', text: '從 Hammerfest LNG 追蹤稽核、Leeson 製程放大與臺北智慧工地數據，談現場適配性、Stop & Re-scope 與三層結案證據。', href: 'article-06.html', cta: '閱讀全文' },
     { ch: 'p', short: '應變閉環', kind: 'analysis', title: '警報響了，然後呢？', meta: '專文 · 2026.12.06', text: '從 Bed Down 的開門連鎖、Amarsul 的獨作警報與 Iowa 的監測數據，談偵測、控制與救援三層閉環，並把應變時間拆成六段來驗證。', href: 'article-05.html', cta: '閱讀全文' },
     { ch: 'p', short: '控制層級', kind: 'analysis', title: '提醒了一百次，為什麼事故還是發生？', meta: '專文 · 2026.11.03', text: '從「叫人小心」到「讓系統不容易出錯」。用米德爾頓酒廠卸桶案例，談控制層級、工程控制與一線參與設計。', href: 'article-01.html', cta: '閱讀全文' },
     { ch: 'p', short: '有效性驗證', kind: 'analysis', title: '風機基礎撐過第一個冬天，為什麼還要回去量？', meta: '專文 · 2026.11.18', text: '用 Rampion 礁體方塊試點拆解三條驗證軌道，再談 CAPA 從執行完成、功能有效到持續有效。', href: 'article-02.html', cta: '閱讀全文' },
