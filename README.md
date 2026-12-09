@@ -64,7 +64,7 @@
 - 英文版沿用站內英式拼寫，但專有名詞與標語保留原文：Systemic Behavioral Safety、Behavior-Based Safety、Interlocking Behavioral Contingencies、"Beyond changing behavior, redesign the systems that shape it."
 
 - 專頁 `#lab` 區塊是「SBS Lab｜研究與實踐系列」：規劃中的進階研究專題（目前標示「籌備中」）。網站上暫時不提「付費」或「免費／付費」的對比字眼。每個 Lab 專題延伸自一篇免費專文，列出研究內容與實踐工具；對應專文結尾用 `.next-topic` 導向 `behavior.html#lab`。
-- 專文內的知識圖用 `<figure class="model wide">` 內嵌 SVG（中英文各一份，顏色用 CSS 變數，手機寬度可橫向捲動）；figcaption 第一行 `<b>` 寫「知識圖 N｜圖名」，下方說明這是概念架構、不是特定機構的標準。五大支柱圖用 `.pillars5-fig`，不寫篇序。
+- 專文內的知識圖用 `<figure class="model wide">` 內嵌 SVG（中英文各一份，顏色用 CSS 變數，手機寬度可橫向捲動）；figcaption 第一行 `<b>` 寫「知識圖 N｜圖名」，下方說明這是概念架構、不是特定機構的標準。「系統性風險治理的面向」圖用 `<figure class="pillars5-fig six" id="fig-six-dimensions">`（目前六格：Design、Verify、Assure、Sense、Respond、Fit），不寫篇序；第 05、06 篇專文都放同一張圖，只差「本文」標在哪一格。新增專文並增加一個面向時，要同步更新所有放這張圖的專文，讓全站一致。
 
 ## 版權宣告
 
