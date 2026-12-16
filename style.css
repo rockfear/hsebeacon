@@ -439,3 +439,24 @@ a.pillar:hover{border-color:var(--accent)}
 .pillars5.p6{grid-template-columns:repeat(3,1fr)}
 @media (max-width:760px){.pillars5.p6{grid-template-columns:1fr}}
 .model .t.st{text-anchor:start}
+/* Podcast */
+.button.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--accent)}
+.button.ghost:hover{background:var(--tint)}
+.pod-listen{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.2rem 0}
+.pod-hero{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(1.2rem,4vw,2.4rem);align-items:start;margin:1.5rem 0 2rem}
+.pod-hero img{width:100%;height:auto;display:block;box-shadow:0 2px 10px rgba(27,42,51,.25)}
+.pod-hero .lede{margin-top:0}
+.episode{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:1.1rem 1.2rem}
+.episode h3{margin:.3rem 0 .6rem;font-size:1.3rem}
+.ep-meta{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;margin:0;font-size:.88rem;color:var(--muted)}
+.ep-no{font:800 .8rem/1 var(--font-mono);letter-spacing:.06em;color:var(--accent-ink);background:var(--accent);padding:.3rem .45rem}
+.pod-embed{display:block;width:100%;max-width:660px;height:175px;border:0;border-radius:10px;overflow:hidden;margin:1rem 0;background:var(--tint)}
+.ep-links{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin:0}
+.pod-list{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-direction:column;gap:.5rem}
+.pod-list li{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;padding:.7rem .9rem;background:var(--tint)}
+.pod-list li a{font-weight:700;flex:1 1 16rem}
+.pod-cover{display:block;text-decoration:none;color:inherit;max-width:360px;justify-self:end}
+.pod-cover img{width:100%;height:auto;display:block;box-shadow:0 2px 10px rgba(27,42,51,.25)}
+.pod-cover span{display:block;margin-top:.6rem;font-size:.9rem;font-weight:700}
+.pod-shelf h2 .h-ico{vertical-align:-.12em}
+@media (max-width:700px){.pod-hero{grid-template-columns:1fr}.pod-hero img{max-width:240px}.pod-cover{justify-self:start;max-width:280px}}

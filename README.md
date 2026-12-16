@@ -70,6 +70,13 @@
 
 - 每一頁的 `<footer class="site-foot">` 內，分享列與期數連結那一行（`.bar`）之後，都要有 `<div class="wrap copyright">` 版權宣告：採用 CC BY-NC-ND 4.0（創用 CC 姓名標示－非商業性－禁止改作）：允許非商業轉載，須註明「環安衛航標 HSE Beacon」、附原文連結且不得修改；商業使用須先取得授權；引用的官方資料與第三方內容依原始來源規定。中文頁連到授權條款的繁體中文頁，英文頁連到英文頁。新增期數或專文時，從範本複製頁尾即可保留，不要刪除。
 
+## Podcast 頁面
+
+- `podcast.html`／`en/podcast.html` 是 Podcast 節目《Safety Moment｜從工作現場到日常生活的系統設計》的頁面，主導覽列（首頁、專文、專頁）都有「Podcast」連結，首頁有 `#podcast` 區塊。
+- 收聽連結：Apple Podcasts 節目頁 `https://podcasts.apple.com/tw/podcast/id6847943893`、SoundOn `https://player.soundon.fm/p/58ec469f-1bbe-494b-8e6a-462fadc6b59d`。
+- 新一集上架時：更新「最新一集」的集數、日期、長度、摘要、Apple 單集連結與播放器 `embed.podcasts.apple.com` 網址；在「節目與專文」清單把該集標為「已上架」；首頁封面下方的「最新一集」文字一併更新。每集對應一篇專文。
+- 封面圖：`assets/podcast-cover.jpg`（1200）、`assets/podcast-cover-600.jpg`。
+
 ## 對外連結
 
 - 所有指向站外的連結（官方來源、Portaly 贊助、分享按鈕、文獻連結等）一律加 `target="_blank" rel="noopener"`，在新分頁開啟；站內連結（相對路徑或 `hsebeacon.com`）維持原分頁。
