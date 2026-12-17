@@ -460,3 +460,16 @@ a.pillar:hover{border-color:var(--accent)}
 .pod-cover span{display:block;margin-top:.6rem;font-size:.9rem;font-weight:700}
 .pod-shelf h2 .h-ico{vertical-align:-.12em}
 @media (max-width:700px){.pod-hero{grid-template-columns:1fr}.pod-hero img{max-width:240px}.pod-cover{justify-self:start;max-width:280px}}
+/* 專文內的 Podcast 連結 */
+.pod-callout{display:flex;gap:1rem;align-items:center;margin:1.4rem 0 2rem;padding:.9rem 1rem;background:var(--band);color:var(--band-ink)}
+.pod-callout img{width:72px;height:72px;flex:none;display:block}
+.pod-callout p{margin:0}
+.pod-k{display:flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:800;letter-spacing:.04em;color:var(--accent)}
+.pod-t{font-size:1rem;line-height:1.55;margin:.15rem 0 .35rem!important}
+.pod-t b{margin-right:.4rem}
+.pod-t span{display:inline-block;margin-left:.5rem;font-size:.82rem;color:var(--band-muted)}
+.pod-a{display:flex;flex-wrap:wrap;gap:.3rem 1.1rem;font-size:.9rem}
+.pod-callout a{color:var(--band-ink)}
+.pod-section{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+@media (max-width:520px){.pod-callout{align-items:flex-start}.pod-callout img{width:56px;height:56px}}
+.pod-callout img{outline:1px solid rgba(238,241,242,.22)}
