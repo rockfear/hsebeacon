@@ -81,7 +81,8 @@
 
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var W = 0, H = 0, dpr = 1;
-  var yaw = 0, pitch = 0.52, zoom = 1, targetYaw = null;
+  var yaw = 0, pitch = 0.52, zoom = null, targetYaw = null;
+  function defZoom() { return W < 700 ? 1 : 0.74; }
   var filter = 'all', selected = NODES[0], hover = null;
   var lastTouch = -1e9, visible = true, t = 0, last = 0, raf = 0;
   var cx, cy, F, D = 22, cosY, sinY, cosP, sinP;
@@ -89,7 +90,8 @@
   function setCam() {
     cosY = Math.cos(yaw); sinY = Math.sin(yaw); cosP = Math.cos(pitch); sinP = Math.sin(pitch);
     var base = Math.min(W * 0.44, H * 0.9) / R_SEA;
-    F = base * D * zoom; cx = W / 2; cy = H * 0.57;
+    if (zoom === null) zoom = defZoom();
+    F = base * D * zoom; cx = W / 2; cy = H * (W < 700 ? 0.57 : 0.47);
   }
   function proj(x, y, z) {
     var x1 = x * cosY + z * sinY, z1 = -x * sinY + z * cosY;
@@ -362,8 +364,8 @@
     b.addEventListener('click', function () {
       var a = b.dataset.act;
       if (a === 'in') zoom = Math.min(1.9, zoom * 1.2);
-      else if (a === 'out') zoom = Math.max(0.7, zoom / 1.2);
-      else { zoom = 1; pitch = 0.52; targetYaw = yaw + wrap(0 - yaw); }
+      else if (a === 'out') zoom = Math.max(0.55, zoom / 1.2);
+      else { zoom = defZoom(); pitch = 0.52; targetYaw = yaw + wrap(0 - yaw); }
       lastTouch = performance.now(); kick(); if (reduce) draw();
     });
   });

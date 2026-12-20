@@ -501,3 +501,20 @@ a.pillar:hover{border-color:var(--accent)}
 .fig-tracks .neq{margin:.9rem 0 0;text-align:center;font-weight:800}
 .signoff{text-align:center;color:var(--muted);font-size:.9rem;letter-spacing:.06em;margin:2rem 0}
 @media (max-width:600px){.kpis,.tracks{grid-template-columns:1fr}.tb-row{grid-template-columns:3.4em minmax(0,1fr) 4.8em}}
+/* 首頁：Banner 與航標海域加寬（2026.12） */
+.masthead>.wrap,.sea>.wrap{width:min(1320px,calc(100% - 40px))}
+.masthead-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr)}
+.sea-grid{grid-template-columns:1fr}
+.sea-stage{min-height:600px}
+.sea-panel{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:.6rem 2rem;align-items:start}
+.sea-panel .sea-card{display:flex!important;flex-direction:column;gap:.6rem}
+.sea-panel details{margin-top:0;border-top:0;border-left:1px solid var(--band-line);padding:0 0 0 1.5rem}
+@media (max-width:860px){
+  .masthead-grid{grid-template-columns:1fr}
+  .sea-stage{min-height:400px}
+  .sea-panel{grid-template-columns:1fr}
+  .sea-panel details{border-left:0;border-top:1px solid var(--band-line);padding:.6rem 0 0}
+}
+body:has(.masthead) .site-head>.wrap{width:min(1320px,calc(100% - 40px))}
+:lang(en) .masthead h1{white-space:nowrap}
+.lead-story p{hyphens:manual;overflow-wrap:normal;word-break:normal}
