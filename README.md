@@ -29,6 +29,7 @@
 ## 寫作原則
 
 - 作者的專文保留原文語氣，只修錯字與事實。
+- 專文全系列的作者自稱一律用「我」（英文 I／my），不用編輯部的「我們」；指管理者與讀者共同處境的「我們」（例如「我們很容易把…」）照常使用。
 - 專文主視覺放在 `assets/article-NN-hero.png`（1200×630，SVG 原檔同名），放在文章標頭之後，並同時作為該篇與英文版的 `og:image`。圖上放主標題與副標題，分享時就看得到；英文版另做一張 `article-NN-hero-en.png`。
 - 每則標示來源類型：官方來源、作者分析、待驗證問題（調查中）。
 - 事件日期、公告日期與資料截止日分開寫。
@@ -80,6 +81,6 @@
 ## 對外連結
 
 - 所有指向站外的連結（官方來源、Portaly 贊助、分享按鈕、文獻連結等）一律加 `target="_blank" rel="noopener"`，在新分頁開啟；站內連結（相對路徑或 `hsebeacon.com`）維持原分頁。
-- 例外：文章內文中引用其他專文或專頁的連結（例如「呼應第一篇文章」），要直接寫出該篇標題（中文用〈標題〉，英文用 “Title”），不寫「第一篇」「第二篇」「前一篇」這類序數或先後順序，改用「《環安衛航標》的文章〈標題〉」「我們的文章〈標題〉」；英文寫 HSE Beacon's essay “Title”，不寫 first / second / previous essay，超連結放在標題上，並加 `target="_blank" rel="noopener"` 開新分頁，讓讀者不會離開目前正在讀的文章。導覽列、延伸閱讀、上一篇／下一篇等連結仍在原分頁開啟。
+- 例外：文章內文中引用其他專文或專頁的連結（例如「呼應第一篇文章」），要直接寫出該篇標題（中文用〈標題〉，英文用 “Title”），不寫「第一篇」「第二篇」「前一篇」這類序數或先後順序，改用「《環安衛航標》的文章〈標題〉」「我的文章〈標題〉」；英文寫 HSE Beacon's essay “Title” 或 my essay “Title”，不寫 first / second / previous essay，超連結放在標題上，並加 `target="_blank" rel="noopener"` 開新分頁，讓讀者不會離開目前正在讀的文章。導覽列、延伸閱讀、上一篇／下一篇等連結仍在原分頁開啟。
 - 每週新增一期或新專文時，推送前用下列指令檢查，結果應為 0：
   `python3 -c "import re,glob;print(sum(1 for f in glob.glob('*.html')+glob.glob('en/*.html') for m in re.finditer(r'<a\s[^>]*href=\"(https?://[^\"]+)\"[^>]*>',open(f).read()) if 'hsebeacon.com' not in m.group(1) and 'target=\"_blank\"' not in m.group(0)))"`

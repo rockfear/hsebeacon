@@ -22,7 +22,7 @@
     { ch: 't', short: '日本', kind: 'official', title: '日本：厚生勞動省公布安全優良職長', fig: '109 名', figLabel: '安全優良職長', meta: '第 07 期 · 12/10 公布 · 頒獎預定 2027/1/15', text: '得獎名單是本週新發布，不代表每項作法已具對照成效。', href: 'issue-07.html#regions', cta: '看第 07 期區域動向' },
     { ch: 't', short: '挪威', kind: 'official', title: '挪威：Havtil 公布 Kårstø 風險與屏障管理稽核', meta: '第 07 期 · 12/7 公布 · 稽核 8/17–25', text: '確認風險矩陣決策支援缺失，另有事件通報改善事項。回覆期限 10/30 早於發布日；未取得公開結案驗證，不能推定完成。', href: 'issue-07.html#regions', cta: '看第 07 期區域動向' },
 
-    { ch: 'p', short: '多維取捨', kind: 'analysis', title: '更省力，為什麼反而慢了？', meta: '專文 · 2026.12.18', text: '從日本照護科技、RW Joinery 與 Didion 粉塵爆炸，談任務摩擦力與四軌獨立驗收法。', href: 'article-07.html', cta: '閱讀全文' },
+    { ch: 'p', short: '四本帳', kind: 'analysis', title: '更省力，為什麼反而慢了？', meta: '專文 · 2026.12.18（12.20 改版）', text: '從奈良照護機構的輔助裝置數據、Morgan 木粉塵判決與 RW Joinery 集塵再利用，談安全科技的四本帳：健康、安全、效率與使用，以及不能被抵銷的風險底線。', href: 'article-07.html', cta: '閱讀全文' },
     { ch: 'p', short: '現場適配', kind: 'analysis', title: '缺失結案了，為什麼現場仍不安全？', meta: '專文 · 2026.12.09', text: '從 Hammerfest LNG 追蹤稽核、Leeson 製程放大與臺北智慧工地數據，談現場適配性、Stop & Re-scope 與三層結案證據。', href: 'article-06.html', cta: '閱讀全文' },
     { ch: 'p', short: '應變閉環', kind: 'analysis', title: '警報響了，然後呢？', meta: '專文 · 2026.12.06', text: '從 Bed Down 的開門連鎖、Amarsul 的獨作警報與 Iowa 的監測數據，談偵測、控制與救援三層閉環，並把應變時間拆成六段來驗證。', href: 'article-05.html', cta: '閱讀全文' },
     { ch: 'p', short: '控制層級', kind: 'analysis', title: '提醒了一百次，為什麼事故還是發生？', meta: '專文 · 2026.11.03', text: '從「叫人小心」到「讓系統不容易出錯」。用米德爾頓酒廠卸桶案例，談控制層級、工程控制與一線參與設計。', href: 'article-01.html', cta: '閱讀全文' },
