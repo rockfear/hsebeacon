@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#1b2a33"/>
+<circle cx="1110" cy="60" r="22" fill="none" stroke="#d6a878" stroke-width="4"/>
+<path d="M1110 22L1110 10" stroke="#d6a878" stroke-width="4" stroke-linecap="round"/>
+<path d="M1148 60L1160 60" stroke="#d6a878" stroke-width="4" stroke-linecap="round"/>
+<path d="M1137 33L1146 24" stroke="#d6a878" stroke-width="4" stroke-linecap="round"/>
+<path d="M1137 87L1146 96" stroke="#d6a878" stroke-width="4" stroke-linecap="round"/>
+<path d="M1083 33L1074 24" stroke="#d6a878" stroke-width="4" stroke-linecap="round"/>
+<rect x="850" y="96" width="290" height="50" rx="6" fill="#c9a46a"/><text x="995" y="130" text-anchor="middle" fill="#1b2a33" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="22" font-weight="800">熱危害底線 Heat Gate</text>
+<path d="M995 146V170" stroke="#c9a46a" stroke-width="3"/><path d="M986 164l9 12 9-12" fill="none" stroke="#c9a46a" stroke-width="3"/>
+<rect x="850" y="186" width="92" height="100" rx="6" fill="#23363f" stroke="#3a4d57" stroke-width="2"/>
+<text x="896" y="226" text-anchor="middle" fill="#eef1f2" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="20" font-weight="700">路程距離</text>
+<text x="896" y="258" text-anchor="middle" fill="#b6c1c6" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="17" font-weight="500">走得到</text>
+<rect x="950" y="186" width="92" height="100" rx="6" fill="#23363f" stroke="#3a4d57" stroke-width="2"/>
+<text x="996" y="226" text-anchor="middle" fill="#eef1f2" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="20" font-weight="700">時間距離</text>
+<text x="996" y="258" text-anchor="middle" fill="#b6c1c6" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="17" font-weight="500">離得開</text>
+<rect x="1050" y="186" width="92" height="100" rx="6" fill="#23363f" stroke="#3a4d57" stroke-width="2"/>
+<text x="1096" y="226" text-anchor="middle" fill="#eef1f2" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="20" font-weight="700">許可距離</text>
+<text x="1096" y="258" text-anchor="middle" fill="#b6c1c6" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="17" font-weight="500">說得出口</text>
+<circle cx="872" cy="372" r="11" fill="#eef1f2"/><path d="M872 384V420M872 420l-12 26M872 420l12 26M872 396l-14 14M872 396l16 8" stroke="#eef1f2" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M900 430 H1040" stroke="#b5503a" stroke-width="4" stroke-dasharray="10 9" stroke-linecap="round"/><path d="M1030 420l12 10-12 10" fill="none" stroke="#b5503a" stroke-width="4" stroke-linecap="round"/>
+<path d="M1052 392 L1100 362 L1148 392 Z" fill="#9fb6c3"/><path d="M1060 392V448M1140 392V448" stroke="#9fb6c3" stroke-width="5"/><path d="M1052 448H1148" stroke="#5b6f79" stroke-width="4"/>
+<rect x="1084" y="418" width="14" height="26" rx="3" fill="#7fb0c8"/>
+<text x="995" y="510" text-anchor="middle" fill="#d6a878" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="20" font-weight="700">空著的休息棚，是誰的問題？</text>
+<text x="72" y="125" fill="#c9a46a" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="1">環安衛航標  HSE Beacon ｜ 風險管理實戰</text>
+<text x="72" y="237" fill="#eef1f2" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="66" font-weight="900">有休息區，</text><text x="72" y="327" fill="#eef1f2" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="66" font-weight="900">為什麼大家還是不休息？</text>
+<rect x="72" y="398" width="56" height="4" fill="#c9a46a"/>
+<text x="72" y="450" fill="#b6c1c6" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="26" font-weight="500">休息要跨過三段距離：走得到、離得開、說得出口——</text>
+<text x="72" y="490" fill="#b6c1c6" font-family="Noto Sans CJK TC, Noto Sans, sans-serif" font-size="26" font-weight="500">從工地行動休息站看熱危害預防的系統設計</text>
+<path d="M72 575 q25 -14 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" fill="none" stroke="#3e5a6a" stroke-width="4" stroke-linecap="round"/>
+</svg>

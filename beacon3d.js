@@ -22,6 +22,7 @@
     { ch: 't', short: '日本', kind: 'official', title: '日本：2025 年度石綿疾病給付確定值', fig: '1,346 件', figLabel: '勞災支給決定（排除石綿肺）', meta: '第 08 期 · 12/16 公布', text: '排除石綿肺的勞災給付請求 1,785 件、支給決定 1,346 件；石綿肺支給另計 50 件。這是申請與認定統計，並非本週新發病或新暴露人數。', href: 'issue-08.html#regions', cta: '看第 08 期區域動向' },
     { ch: 't', short: '歐盟', kind: 'official', title: '歐洲：OiRA 影視工具更新與 IOE 數位安衛指引', meta: '第 08 期 · 12/14、12/16 發布', text: 'OiRA 影視製作工具增加心理社會風險及性騷擾預防重點；IOE 發布 AI 與數位創新安衛指引。工具及指引已發布，尚非事故下降的效果評估，也不是歐盟新法規。', href: 'issue-08.html#regions', cta: '看第 08 期區域動向' },
 
+    { ch: 'p', short: '休息三距離', kind: 'analysis', title: '有休息區，為什麼大家還是不休息？', meta: '專文 · 2026.12.22', text: '從新舜營造的行動休息站出發，談休息三距離：路程距離、時間距離與許可距離，以及不能被工期交換的熱危害底線（Heat Gate）。', href: 'article-08.html', cta: '閱讀全文' },
     { ch: 'p', short: '四本帳', kind: 'analysis', title: '更省力，為什麼反而慢了？', meta: '專文 · 2026.12.18（12.20 改版）', text: '從奈良照護機構的輔助裝置數據、Morgan 木粉塵判決與 RW Joinery 集塵再利用，談安全科技的四本帳：健康、安全、效率與使用，以及不能被抵銷的風險底線。', href: 'article-07.html', cta: '閱讀全文' },
     { ch: 'p', short: '現場適配', kind: 'analysis', title: '缺失結案了，為什麼現場仍不安全？', meta: '專文 · 2026.12.09', text: '從 Hammerfest LNG 追蹤稽核、Leeson 製程放大與臺北智慧工地數據，談現場適配性、Stop & Re-scope 與三層結案證據。', href: 'article-06.html', cta: '閱讀全文' },
     { ch: 'p', short: '應變閉環', kind: 'analysis', title: '警報響了，然後呢？', meta: '專文 · 2026.12.06', text: '從 Bed Down 的開門連鎖、Amarsul 的獨作警報與 Iowa 的監測數據，談偵測、控制與救援三層閉環，並把應變時間拆成六段來驗證。', href: 'article-05.html', cta: '閱讀全文' },
