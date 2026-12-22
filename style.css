@@ -518,3 +518,15 @@ a.pillar:hover{border-color:var(--accent)}
 body:has(.masthead) .site-head>.wrap{width:min(1320px,calc(100% - 40px))}
 :lang(en) .masthead h1{white-space:nowrap}
 .lead-story p{hyphens:manual;overflow-wrap:normal;word-break:normal}
+/* Podcast 單集圖卡 */
+.ep-card{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:1rem 1.2rem;align-items:start;margin-top:1.2rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.ep-card-img img{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.ep-card p{margin:0}
+.ep-card-k{font-size:.8rem;font-weight:800;letter-spacing:.04em;color:var(--tag)}
+.ep-card-t{font-weight:800;font-size:1.05rem;margin:.15rem 0 .3rem!important}
+.ep-card-d{font-size:.9rem;color:var(--muted)}
+.ep-dl{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem!important}
+.ep-dl a{display:inline-flex;align-items:center;gap:.3rem;padding:.35rem .65rem;font-size:.85rem;font-weight:700;text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.ep-dl a::before{content:"↓";font-weight:800}
+.ep-dl a:hover{background:var(--tint)}
+@media (max-width:600px){.ep-card{grid-template-columns:1fr}}

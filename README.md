@@ -132,6 +132,7 @@
 - `podcast.html`／`en/podcast.html` 是 Podcast 節目《Safety Moment｜從工作現場到日常生活的系統設計》的頁面，主導覽列（首頁、專文、專頁）都有「Podcast」連結，首頁有 `#podcast` 區塊。
 - 收聽連結：Apple Podcasts 節目頁 `https://podcasts.apple.com/tw/podcast/id6847943893`、SoundOn `https://player.soundon.fm/p/58ec469f-1bbe-494b-8e6a-462fadc6b59d`。
 - 新一集上架時：更新「最新一集」的集數、日期、長度、摘要、Apple 單集連結與播放器 `embed.podcasts.apple.com` 網址；在「節目與專文」清單把該集標為「已上架」；首頁封面下方的「最新一集」文字一併更新。每集對應一篇專文，對應的專文要同步加上 Podcast 連結：分享列（`.share-top`）之後放 `<aside class="pod-callout">`，資料來源（`.sources`）之前放 `<section class="pod-section" id="listen">` 與 Apple 播放器（參考 `article-01.html`）。
+- 每集圖卡（Meeting Card，使用者放在 Google Drive「Safety Moment／EPxx｜標題」資料夾，中英文各 PNG 與 PDF）：複製到 `assets/podcast/`（檔名沿用 `Safety_Moment_EPxx_Meeting_Card_ZH/EN`），另做 640×360 縮圖 `epxx-card-zh/en-thumb.jpg`，在該集區塊的 `.ep-links` 之後放 `<div class="ep-card">` 下載區（參考 EP01）。
 - 封面圖：`assets/podcast-cover.jpg`（1200）、`assets/podcast-cover-600.jpg`。
 
 ## 對外連結
