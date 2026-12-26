@@ -530,3 +530,9 @@ body:has(.masthead) .site-head>.wrap{width:min(1320px,calc(100% - 40px))}
 .ep-dl a::before{content:"↓";font-weight:800}
 .ep-dl a:hover{background:var(--tint)}
 @media (max-width:600px){.ep-card{grid-template-columns:1fr}}
+
+/* 電子報預約 */
+.waitlist{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;align-items:center;justify-content:space-between;margin:2rem 0;padding:1.1rem 1.2rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent)}
+.waitlist>div{flex:1 1 300px}
+.waitlist p{margin:0}
+.waitlist .waitlist-t{font-weight:800;margin-bottom:.15rem}

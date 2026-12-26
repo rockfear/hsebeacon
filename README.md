@@ -124,6 +124,12 @@ Instagram 用 5～6 張輪播短句，連結寫「在個人檔案」；Threads �
 - 對行為科學等學科的說法不要過度概括，例如寫「行為科學想回答的問題」，不寫「行為科學的研究主軸」。
 - 可以談台灣人的性格，但不可把問題歸因於個性；幽默不針對特定個人、公司或族群。
 
+## 流量分析與隱私說明
+
+- 每頁 `<head>` 結尾載入 `analytics.js`（英文頁為 `../analytics.js`），使用 Google Analytics 4，只在 `hsebeacon.com` 上執行。新頁面從範本複製即可保留，不要刪除，也不要另外貼一份 GA 代碼。
+- 廣告功能全部關閉；歐洲經濟區、英國與瑞士訪客預設不使用分析 Cookie；讀者可以在 `privacy.html` 停用。
+- 蒐集的資料或使用的服務改變時，要先更新 `privacy.html` 與 `en/privacy.html`。每頁頁尾都有連結。
+
 ## 分享列
 
 每期週報與每篇專文的開頭（週報在 `.issue-meta` 之後、專文在文章 `<header>` 之後，`class="share share-top"`）與結尾（週報在 `</main>` 前、專文在延伸閱讀 `nav.next` 前）各有一條 `<section class="share">` 分享列，並在 `</body>` 前載入 `share.js`。新增期數或專文時沿用範本即可，分享網址由 `share.js` 依當前頁面自動產生。按鈕圖示放在 `assets/`，取自 Facebook、LINE、Instagram 官方品牌素材的單色版，以 CSS 遮罩套用網站顏色。
