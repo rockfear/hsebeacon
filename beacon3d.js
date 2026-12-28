@@ -22,6 +22,7 @@
     { ch: 't', short: '日本', kind: 'official', title: '日本：長生炭礦潛水與挖掘安全性報告', meta: '第 09 期 · 12/25 公布', text: '厚勞省認為現階段難確認潛水安全；水中無人機也有纜線纏繞與無法回收風險。屬安全性評估結論，非改善成功。', href: 'issue-09.html#regions', cta: '看第 09 期區域動向' },
     { ch: 't', short: '愛爾蘭', kind: 'official', title: '愛爾蘭：離岸風電國家安全路徑圖', fig: '14 領域', figLabel: '海事應變、吊裝、高處、危害能源及能力認證等', meta: '第 09 期 · 12/14 發布（早於本週）', text: '屬協調與制度建議，尚無減災結果；選用原因是再生能源跨機關責任界面與台灣相關。', href: 'issue-09.html#region-ireland', cta: '看第 09 期區域動向' },
 
+    { ch: 'p', short: '三重確認', kind: 'analysis', title: '工程提早完工，為什麼還不能說有效？', meta: '專文 · 2026.12.29', text: '從 Tijuana 污水治理的季度數據、日本小廠降噪量測與 United Utilities 判決，談三重確認卡：完工卡、改善卡與成效卡各有證據，以及修復完成前的過渡期底線（Interim Gate）。', href: 'article-09.html', cta: '閱讀全文' },
     { ch: 'p', short: '休息三距離', kind: 'analysis', title: '有休息區，為什麼大家還是不休息？', meta: '專文 · 2026.12.22', text: '從新舜營造的行動休息站出發，談休息三距離：路程距離、時間距離與許可距離，以及不能被工期交換的熱危害底線（Heat Gate）。', href: 'article-08.html', cta: '閱讀全文' },
     { ch: 'p', short: '四本帳', kind: 'analysis', title: '更省力，為什麼反而慢了？', meta: '專文 · 2026.12.18（12.20 改版）', text: '從奈良照護機構的輔助裝置數據、Morgan 木粉塵判決與 RW Joinery 集塵再利用，談安全科技的四本帳：健康、安全、效率與使用，以及不能被抵銷的風險底線。', href: 'article-07.html', cta: '閱讀全文' },
     { ch: 'p', short: '現場適配', kind: 'analysis', title: '缺失結案了，為什麼現場仍不安全？', meta: '專文 · 2026.12.09', text: '從 Hammerfest LNG 追蹤稽核、Leeson 製程放大與臺北智慧工地數據，談現場適配性、Stop & Re-scope 與三層結案證據。', href: 'article-06.html', cta: '閱讀全文' },
