@@ -536,3 +536,16 @@ body:has(.masthead) .site-head>.wrap{width:min(1320px,calc(100% - 40px))}
 .waitlist>div{flex:1 1 300px}
 .waitlist p{margin:0}
 .waitlist .waitlist-t{font-weight:800;margin-bottom:.15rem}
+
+/* 週報：一案一判斷（第 09 期起） */
+.scan.featured{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.take{border-top:1px solid var(--line);margin:.75rem 0;padding-top:.6rem;width:100%}
+.take p{margin:.35rem 0;max-width:var(--measure)}
+.take .take-h{font-weight:800;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.take ol{margin:.3rem 0 .2rem;padding-inline-start:1.4em;max-width:var(--measure)}
+.take li{margin:.25rem 0}
+.scan .take p,.scan .take li{font-size:.95rem}
+details.more{margin-top:1rem;border:1px solid var(--line);background:var(--card)}
+details.more>summary{cursor:pointer;font-weight:800;padding:.8rem 1rem}
+details.more>.scan{border-width:1px 0 0}
+.ref{font-size:.85em;font-weight:600;white-space:nowrap;margin-inline-start:.3em}
